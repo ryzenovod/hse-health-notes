@@ -1,0 +1,95 @@
+/* Open Props presets and Hero Patterns artwork. See assets/appearance/credits.txt. */
+.session-hero {
+  isolation: isolate;
+  position: relative;
+  background: var(--gradient-23);
+  border: 0;
+  border-radius: var(--radius-4);
+  box-shadow: var(--shadow-4);
+}
+
+.session-hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: inherit;
+  background: url("../../assets/appearance/topography.svg") right center / 38rem auto repeat;
+  mask-image: linear-gradient(110deg, transparent, black 80%);
+  pointer-events: none;
+}
+
+.md-typeset .session-hero h1,
+.session-hero .session-lead,
+.session-actions .session-button--line {
+  color: var(--color-dark-ink);
+}
+
+.session-actions .session-button {
+  border-radius: var(--radius-round);
+}
+.session-actions .session-button--accent {
+  background: var(--color-dark-ink);
+  color: var(--color-dark-accent-ink);
+}
+.session-actions .session-button--accent:hover {
+  background: var(--color-dark-accent-2);
+  color: var(--color-dark-accent-ink);
+}
+.session-actions .session-button--line {
+  box-shadow: inset 0 0 0 1px currentColor;
+}
+.session-actions .session-button--line:hover {
+  background: var(--color-dark-paper);
+}
+.session-actions .session-button:focus-visible {
+  outline-color: var(--color-dark-ink);
+}
+
+.session-sheet,
+.exam-schedule > div {
+  border: 0;
+  border-radius: var(--radius-3);
+  box-shadow: var(--shadow-4);
+}
+
+.session-sheet {
+  box-shadow: var(--shadow-6);
+}
+
+.exam-schedule > div {
+  display: flex;
+  flex-direction: column;
+  border: var(--rule-hair) solid var(--color-rule);
+  background: var(--color-sheet);
+}
+.exam-schedule > div > :first-child strong {
+  display: inline-block;
+  padding: var(--space-2xs) var(--space-sm);
+  border-radius: var(--radius-round);
+  background: var(--color-ink);
+  color: var(--color-sheet);
+}
+.exam-schedule > div > :last-child {
+  margin-top: auto;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .session-hero h1,
+  .session-lead,
+  .session-actions,
+  .session-sheet__rows > div,
+  .exam-schedule > div {
+    animation: var(--animation-fade-out) reverse backwards;
+  }
+  .session-lead,
+  .session-sheet__rows > :nth-child(2),
+  .exam-schedule > :nth-child(2) { animation-delay: 60ms; }
+  .session-actions,
+  .session-sheet__rows > :nth-child(3),
+  .exam-schedule > :nth-child(3) { animation-delay: 120ms; }
+
+  .session-actions .session-button {
+    transition: background-color var(--dur-short) var(--ease-3);
+  }
+}

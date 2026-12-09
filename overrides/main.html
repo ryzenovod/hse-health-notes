@@ -2,6 +2,10 @@
 
 {% block extrahead %}
   {{ super() }}
+  {% if page and page.file.src_uri in ["index.md", "exams/index.md"] %}
+    <link rel="stylesheet" href="{{ 'assets/appearance/open-props.min.css' | url }}">
+    <link rel="stylesheet" href="{{ 'stylesheets/almanac/session.css' | url }}">
+  {% endif %}
   {% set social_title = page.meta.title if page and page.meta and page.meta.title else config.site_name %}
   {% set social_description = page.meta.description if page and page.meta and page.meta.description else config.site_description %}
   <meta property="og:type" content="website">

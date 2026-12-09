@@ -4,3 +4,9 @@
   {% include "partials/session-hero.html" %}
   {{ page.content }}
 {% endblock %}
+
+{% block scripts %}
+  {{ super() }}
+  <script defer src="{{ 'assets/appearance/vanilla-tilt.min.js' | url }}"></script>
+  <script defer src="{{ 'javascripts/session-motion.js' | url }}"></script>
+{% endblock %}

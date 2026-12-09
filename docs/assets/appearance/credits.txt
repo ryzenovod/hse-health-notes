@@ -1,0 +1,10 @@
+Open Props 1.7.23 by Adam Argyle. Gradients, shadows, borders, easings and animation presets.
+https://github.com/argyleink/open-props (MIT, see open-props-LICENSE.txt)
+
+Vanilla Tilt 1.8.1 by Micku7zu and contributors.
+https://github.com/micku7zu/vanilla-tilt.js (MIT, see vanilla-tilt-LICENSE.txt)
+
+Topography from Hero Patterns by Steve Schoger. Fill and opacity selected for the website.
+https://heropatterns.com/ — https://creativecommons.org/licenses/by/4.0/
+SVG exported with hero-patterns 2.1.0 by lowmess.
+https://github.com/lowmess/hero-patterns (MIT, see hero-patterns-LICENSE.txt)
