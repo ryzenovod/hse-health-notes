@@ -12,21 +12,31 @@
 - полнотекстовый поиск, светлая и тёмная темы, мобильная навигация.
 - локальные SVG-схемы и формулы: MathJax 3.2.2 загружается асинхронно только в статьях с математикой, без внешнего CDN.
 
-## Локальный запуск
+## Локальная сборка
+
+Нужны Python и Node.js.
 
 ```bash
 python3 -m venv .venv
 .venv/bin/python -m pip install --require-hashes -r requirements.lock
-.venv/bin/mkdocs serve
-```
-
-Строгая проверка сборки:
-
-```bash
+npm ci
 .venv/bin/mkdocs build --strict
+npm run index
 .venv/bin/python scripts/check_site.py site
 .venv/bin/python -m unittest discover -s tests
 ```
+
+Для просмотра собранного сайта по тому же префиксу, что на GitHub Pages:
+
+```bash
+mkdir -p work/preview
+ln -sfn ../../site work/preview/hse-health-notes
+python3 -m http.server 8432 --bind 127.0.0.1 --directory work/preview
+```
+
+Открыть <http://127.0.0.1:8432/hse-health-notes/>. После изменений Markdown повторите сборку и индексацию.
+
+Главная использует [Almanac из Hallmark](https://github.com/ryzenovod/hallmark/tree/7ec8682/site/themes/almanac). Поиск работает через [Pagefind](https://pagefind.app/), который строит индекс из HTML и подгружает нужные части во время поиска.
 
 ## Публикация
 

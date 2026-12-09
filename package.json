@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "pagefind": "1.6.0"
+  },
+  "private": true,
+  "scripts": {
+    "index": "pagefind --site site --root-selector article.md-content__inner"
+  }
+}

@@ -30,8 +30,17 @@ jobs:
       - name: Install dependencies
         run: python -m pip install --require-hashes -r requirements.lock
 
-      - name: Build documentation
-        run: mkdocs build --strict
+      - name: Set up Node
+        uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
+        with:
+          node-version: "24"
+          cache: npm
+
+      - name: Build documentation and search
+        run: |
+          npm ci
+          mkdocs build --strict
+          npm run index
 
       - name: Check built site
         run: |

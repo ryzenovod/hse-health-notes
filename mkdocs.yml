@@ -26,19 +26,14 @@ theme:
         icon: material/weather-sunny
         name: Включить светлую тему
   features:
-    - navigation.instant
     - navigation.tabs
     - navigation.sections
-    - navigation.expand
+    - navigation.prune
     - navigation.top
-    - search.suggest
-    - search.highlight
     - content.code.copy
     - toc.follow
 
-plugins:
-  - search:
-      lang: ru
+plugins: []
 
 markdown_extensions:
   - meta
@@ -56,12 +51,19 @@ markdown_extensions:
 
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/almanac/site.css
 
 extra:
   generator: false
 
 nav:
   - Главная: index.md
+  - Экзамены:
+      - Расписание: exams/index.md
+      - Медицинские и страховые организации: exams/medical-organizations.md
+      - Экономика социальной сферы: exams/social-sector.md
+      - Организация и экономика здравоохранения: exams/healthcare.md
+  - Поиск: search.md
   - Конспекты: year-1/notes.md
   - 1 курс:
       - Обзор дисциплин: year-1/index.md
@@ -138,3 +140,6 @@ nav:
 
 extra_javascript:
   - javascripts/mathjax.js
+  - javascripts/search.js
+  - javascripts/quiz.js
+  - javascripts/header-controls.js

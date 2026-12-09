@@ -1,26 +1,13 @@
 ---
 title: Главная
 description: Конспекты магистратуры «Управление и экономика здравоохранения» НИУ ВШЭ
+template: session-home.html
 hide:
   - navigation
   - toc
 ---
 
-<section class="hero" markdown>
-
-<span class="eyebrow">НИУ ВШЭ · магистратура</span>
-
-# Управление и экономика здравоохранения
-
-Конспекты по предметам, задачи с решениями и материалы для подготовки к семинарам и экзаменам.
-
-[Смотреть конспекты](year-1/notes.md){ .md-button .md-button--primary }
-[Открыть 1 курс](year-1/index.md){ .md-button }
-[Открыть программу ВШЭ](https://www.hse.ru/ma/health/courses){ .md-button }
-
-</section>
-
-## Последние занятия
+## Последние занятия { #_2 }
 
 - **УЭЗ, 11 ноября:** [Ростислав Павлов — базовые принципы управления МО, процессы, ИИ, лидерство и культура безопасности](year-1/healthcare-economics-pavlov-management-principles.md).
 - **НИС, 5 ноября:** [Игорь Шейман — создание КСГ, кадровый дефицит и методология Case Study](year-1/research-seminar-sheiman-intro-and-case-study.md).
@@ -33,35 +20,35 @@ hide:
 - **Управление организациями, 28 сентября:** [интеграция больниц, поддержка персонала и управление сетью клиник](year-1/medical-organization-cases.md).
 - **Налоговый семинар ЭОС:** [подробные решения задач № 12–22 и расчёт налогового клина](year-1/public-sector-economics-tax-seminar.md).
 
-## Материалы
+## Материалы { #_3 }
 
 <div class="feature-grid" markdown>
 
 <article class="feature-card feature-card--accent" markdown>
 
-### Конспекты
+### Конспекты { #_4 }
 
 Конспекты по доказательной медицине, управлению здравоохранением, общественному выбору и микроэкономике.
 
-[Открыть все конспекты →](year-1/notes.md)
+[Открыть все конспекты](year-1/notes.md)
 
-[Доказательная медицина →](module-1/epidemiology-lecture-1.md)
+[Доказательная медицина](module-1/epidemiology-lecture-1.md)
 
-[Управление изменениями в здравоохранении →](year-1/healthcare-management-and-change.md)
+[Управление изменениями](year-1/healthcare-management-and-change.md)
 
-[Общественный выбор и бюрократия →](year-1/public-sector-economics-public-choice.md)
+[Общественный выбор](year-1/public-sector-economics-public-choice.md)
 
 </article>
 
 <article class="feature-card" markdown>
 
-### Первый курс
+### Первый курс { #_5 }
 
 Карты дисциплин, календарь модулей, формы контроля и ориентиры по курсовой.
 
-[Смотреть структуру 1 курса →](year-1/index.md)
+[Структура 1 курса](year-1/index.md)
 
-[Открыть памятку →](year-1/important.md)
+[Памятка](year-1/important.md)
 
 </article>
 
