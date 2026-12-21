@@ -40,13 +40,18 @@
     const panels = [...quizSet.querySelectorAll(".exam-quiz-panel")];
     const questionBank = [...quizSet.querySelectorAll(".exam-quiz fieldset")]
       .map(question => question.cloneNode(true));
+    const shishkinQuestions = questionBank.filter(question => question.dataset.lecturer === "shishkin");
+    const kolosnitsynaQuestions = questionBank.filter(question => question.dataset.lecturer === "kolosnitsyna");
     const randomQuiz = quizSet.querySelector("#social-quiz-random");
     const randomActions = randomQuiz.querySelector(".exam-quiz__actions");
 
     function newRandomTest() {
       randomQuiz.reset();
       randomQuiz.querySelectorAll("fieldset").forEach(question => question.remove());
-      const questions = shuffle(questionBank).slice(0, 10).map(createRandomQuestion);
+      const questions = [
+        ...shuffle(shishkinQuestions).slice(0, 6),
+        ...shuffle(kolosnitsynaQuestions).slice(0, 4),
+      ].map(createRandomQuestion);
       randomActions.before(...questions);
     }
 
