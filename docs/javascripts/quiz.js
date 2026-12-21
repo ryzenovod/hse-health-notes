@@ -1,5 +1,5 @@
 (() => {
-  const answerLetters = ["А", "Б", "В"];
+  const answerLetters = [..."АБВГДЕЖЗИ"];
 
   function shuffle(items) {
     const shuffled = [...items];
@@ -21,7 +21,7 @@
       const text = label.querySelector("span");
       const letter = answerLetters[answerIndex];
       input.name = `q${index + 1}`;
-      text.textContent = text.textContent.replace(/^[АБВ]\./, `${letter}.`);
+      text.textContent = text.textContent.replace(/^[АБВГДЕЖЗИ]\./, `${letter}.`);
       if (input.value === "1") {
         feedback.querySelector("strong").textContent = `Ответ ${letter}.`;
       }
