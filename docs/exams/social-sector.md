@@ -20,11 +20,11 @@ description: Восемь вариантов теста по экономике 
 
 ## Пробные тесты
 
-Выберите вариант, ответьте на все 10 вопросов и нажмите «Проверить ответы». После проверки будут показаны итоговый балл, верные варианты и объяснения. Случайный тест выбирает 10 разных вопросов из всех 80 и перемешивает ответы. На экзаменационных листах 2025 года требуется выбрать один наиболее полный верный ответ, в том числе комбинацию утверждений. Исходный тест и пять дополнительных вариантов составлены по конспектам С. В. Шишкина и М. Г. Колосницыной.
+Выберите вариант, ответьте на все 10 вопросов и нажмите «Проверить ответы». После проверки будут показаны итоговый балл, верные варианты и объяснения. Случайный тест выбирает 10 разных вопросов из всех 80 и перемешивает ответы. На экзаменационных листах 2025 года требуется выбрать один наиболее полный верный ответ, в том числе комбинацию утверждений. Все шесть тренировочных вариантов составлены по конспектам С. В. Шишкина и М. Г. Колосницыной в формате комбинаций утверждений. Выбирайте наиболее полный верный ответ; каждое задание оценивается в 1 балл.
 
 <div class="exam-quiz-set">
   <div class="exam-quiz-nav" aria-label="Варианты теста" hidden>
-    <button class="md-button" type="button" data-variant="0" aria-pressed="true">Исходный тест</button>
+    <button class="md-button" type="button" data-variant="0" aria-pressed="true">Базовый тест</button>
     <button class="md-button" type="button" data-variant="random" aria-pressed="false">Случайный тест</button>
     <button class="md-button" type="button" data-variant="1" aria-pressed="false">Вариант 1</button>
     <button class="md-button" type="button" data-variant="2" aria-pressed="false">Вариант 2</button>
@@ -34,78 +34,186 @@ description: Восемь вариантов теста по экономике 
     <button class="md-button" type="button" data-variant="past-1" aria-pressed="false">Экзамен 2025 · вариант 1</button>
     <button class="md-button" type="button" data-variant="past-3" aria-pressed="false">Экзамен 2025 · вариант 3</button>
   </div>
-  <section class="exam-quiz-panel" data-variant="0" aria-label="Исходный пробный тест">
-  <h3>Исходный пробный тест</h3>
+  <section class="exam-quiz-panel" data-variant="0" aria-label="Базовый тренировочный тест">
+  <h3>Базовый тренировочный тест</h3>
   <form id="social-quiz" class="exam-quiz">
     <fieldset>
-      <legend>1. Что отличает некоммерческую организацию?</legend>
-      <label><input type="radio" name="q1" value="0" required><span>А. Любая платная деятельность запрещена.</span></label>
-      <label><input type="radio" name="q1" value="1" required><span>Б. Извлечение прибыли не является основной целью, прибыль в общем случае не распределяется между участниками.</span></label>
-      <label><input type="radio" name="q1" value="0" required><span>В. Организация существует только на бюджетные средства.</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ Б.</strong> Возможность получать доход совместима со статусом НКО при установленных законом условиях. </div>
+      <legend>1. Какие утверждения о некоммерческих организациях верны?</legend>
+      <ol class="exam-quiz__statements">
+        <li>В общем случае прибыль не распределяется между участниками</li>
+        <li>Извлечение прибыли не является их основной целью</li>
+        <li>Любая некоммерческая организация должна существовать исключительно за счёт пожертвований</li>
+        <li>Приносящая доход деятельность может служить уставным целям</li>
+      </ol>
+      <label><input type="radio" name="q1" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Д. Верно 2 и 3</span></label>
+      <label><input type="radio" name="q1" value="1" required><span>Е. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Ж. Верно 1, 2 и 3</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Е.</strong> НКО создаются для уставных целей и могут получать доход в предусмотренных законом пределах, направляя его на эти цели. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Организации и социальная сфера</a></div>
     </fieldset>
     <fieldset>
-      <legend>2. Какой риск возникает до заключения договора, если страховщик плохо различает группы клиентов?</legend>
-      <label><input type="radio" name="q2" value="1" required><span>А. Неблагоприятный отбор.</span></label>
-      <label><input type="radio" name="q2" value="0" required><span>Б. Моральный риск.</span></label>
-      <label><input type="radio" name="q2" value="0" required><span>В. Риск ликвидности.</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> Риск связан с различием в составе тех, кто заключает договор. </div>
+      <legend>2. Какие утверждения о неблагоприятном отборе в страховании верны?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Он возникает из-за различий в информации о риске до заключения договора</li>
+        <li>Обязательное страхование автоматически усиливает неблагоприятный отбор</li>
+        <li>Его причиной является увеличение потребления услуг после покупки полиса</li>
+        <li>Лица с высоким риском могут чаще выбирать страхование</li>
+      </ol>
+      <label><input type="radio" name="q2" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Д. Верно 1, 2 и 3</span></label>
+      <label><input type="radio" name="q2" value="1" required><span>Е. Верно 1 и 4</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Ж. Верно 1 и 3</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Е.</strong> Неблагоприятный отбор связан с составом страхового пула. Изменение поведения после заключения договора относится к моральному риску. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></div>
     </fieldset>
     <fieldset>
-      <legend>3. Что из перечисленного иллюстрирует моральный риск в страховании?</legend>
-      <label><input type="radio" name="q3" value="0" required><span>А. Люди с высоким риском чаще покупают полис.</span></label>
-      <label><input type="radio" name="q3" value="0" required><span>Б. Взнос известен заранее.</span></label>
-      <label><input type="radio" name="q3" value="1" required><span>В. После покупки полиса дополнительные услуги обходятся пациенту дешевле и спрос на них растёт.</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ В.</strong> После страхования меняется цена дополнительной услуги для пациента. </div>
+      <legend>3. Что характеризует моральный риск в медицинском страховании?</legend>
+      <ol class="exam-quiz__statements">
+        <li>После получения полиса могут меняться стимулы к осторожности</li>
+        <li>Снижение цены услуги для пациента может стимулировать дополнительное потребление</li>
+        <li>Соплатежи и контроль обоснованности назначений могут ограничивать избыточный спрос</li>
+        <li>Страховщик не различает скрытые риски до заключения договора</li>
+      </ol>
+      <label><input type="radio" name="q3" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Д. Верно 1 и 2</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Е. Верно 1 и 3</span></label>
+      <label><input type="radio" name="q3" value="1" required><span>Ж. Верно 1, 2 и 3</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Ж.</strong> Моральный риск проявляется в изменении поведения при наличии страховой защиты. Соплатежи и контроль влияют на стимулы. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></div>
     </fieldset>
     <fieldset>
-      <legend>4. Откуда идут средства на выплаты в распределительной пенсионной системе?</legend>
-      <label><input type="radio" name="q4" value="1" required><span>А. Из текущих поступлений от работающих и иных источников финансирования этой системы.</span></label>
-      <label><input type="radio" name="q4" value="0" required><span>Б. Только из накопленного капитала самого пенсионера.</span></label>
-      <label><input type="radio" name="q4" value="0" required><span>В. Только из добровольных пожертвований.</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> Текущие поступления идут на текущие выплаты. </div>
+      <legend>4. Какие утверждения о распределительной пенсионной системе верны?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Система основана на солидарности поколений</li>
+        <li>При прочих равных сокращение числа плательщиков относительно пенсионеров ухудшает её баланс</li>
+        <li>Текущие поступления направляются на выплаты нынешним пенсионерам</li>
+        <li>Индивидуальные накопления каждого пенсионера являются единственным источником его пенсии</li>
+      </ol>
+      <label><input type="radio" name="q4" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q4" value="1" required><span>Д. Верно 1, 2 и 3</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Е. Верно 2 и 4</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Ж. Верно 3 и 4</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> Распределительная модель PAYG использует текущие доходы системы для текущих выплат и чувствительна к демографическому соотношению. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></div>
     </fieldset>
     <fieldset>
-      <legend>5. Какой пример относится к активной политике занятости?</legend>
-      <label><input type="radio" name="q5" value="0" required><span>А. Пособие по безработице.</span></label>
-      <label><input type="radio" name="q5" value="1" required><span>Б. Субсидия на переезд к месту новой работы.</span></label>
-      <label><input type="radio" name="q5" value="0" required><span>В. Выплата накопительной пенсии.</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ Б.</strong> Это инструмент содействия трудоустройству. Пособие поддерживает доход в период безработицы. </div>
+      <legend>5. Какие меры относятся к активной политике занятости?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Субсидирование найма безработных работодателями</li>
+        <li>Субсидия на переезд к месту новой работы</li>
+        <li>Профессиональное переобучение безработных</li>
+        <li>Содействие трудоустройству и поиск вакансий</li>
+      </ol>
+      <label><input type="radio" name="q5" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Д. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Е. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q5" value="1" required><span>Ж. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Ж.</strong> Профессиональное обучение, субсидии на найм, подбор вакансий и поддержка мобильности помогают трудоустройству и относятся к активной политике занятости. <a href="../../year-1/social-sector/">Темы 4–5 · Карта курса</a></div>
     </fieldset>
     <fieldset>
-      <legend>6. Что создаёт ловушку бедности?</legend>
-      <label><input type="radio" name="q6" value="0" required><span>А. Рост зарплаты автоматически повышает пособие.</span></label>
-      <label><input type="radio" name="q6" value="0" required><span>Б. Ставка замещения пенсии выше нуля.</span></label>
-      <label><input type="radio" name="q6" value="1" required><span>В. При росте заработка получатель резко теряет пособие, поэтому располагаемый доход почти не растёт.</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ В.</strong> При расчёте эффекта новой работы сравнивают располагаемый доход с учётом потерянных выплат. </div>
+      <legend>6. Какие обстоятельства способствуют возникновению ловушки бедности?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Высокая эффективная предельная ставка изъятия дохода</li>
+        <li>Дополнительный заработок всегда целиком увеличивает располагаемый доход получателя пособия</li>
+        <li>Резкая потеря адресного пособия при небольшом росте заработка</li>
+        <li>Плавное сокращение пособия, при котором располагаемый доход продолжает существенно расти</li>
+      </ol>
+      <label><input type="radio" name="q6" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Д. Верно 2 и 3</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Е. Верно 1, 2 и 3</span></label>
+      <label><input type="radio" name="q6" value="1" required><span>Ж. Верно 1 и 3</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Ж.</strong> Ловушка бедности возникает, когда дополнительные заработки в значительной степени компенсируются утратой трансфертов или другими изъятиями. <a href="../../year-1/social-sector/">Темы 4–5 · Карта курса</a></div>
     </fieldset>
     <fieldset>
-      <legend>7. Какая особенность рынка позволяет поставщику влиять на объём назначаемых услуг?</legend>
-      <label><input type="radio" name="q7" value="0" required><span>А. Совершенная информированность пациента.</span></label>
-      <label><input type="radio" name="q7" value="1" required><span>Б. Информационное преимущество поставщика.</span></label>
-      <label><input type="radio" name="q7" value="0" required><span>В. Единая цена на каждую услугу.</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ Б.</strong> При асимметрии информации пациент зависит от совета поставщика. </div>
+      <legend>7. Какие обстоятельства могут способствовать индуцированному спросу на медицинские услуги?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Совершенная информированность пациента и независимая оценка необходимости каждой услуги</li>
+        <li>Влияние врача на решение пациента о лечении</li>
+        <li>Информационное преимущество поставщика над пациентом</li>
+        <li>Вознаграждение поставщика за дополнительный оплачиваемый объём</li>
+      </ol>
+      <label><input type="radio" name="q7" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Д. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Е. Верно 3 и 4</span></label>
+      <label><input type="radio" name="q7" value="1" required><span>Ж. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Ж.</strong> Пациент полагается на профессиональную рекомендацию, а финансовые стимулы поставщика могут способствовать назначению избыточной помощи. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>8. Что делает объединение средств (pooling)?</legend>
-      <label><input type="radio" name="q8" value="1" required><span>А. Распределяет финансовый риск между участниками.</span></label>
-      <label><input type="radio" name="q8" value="0" required><span>Б. Определяет диагноз.</span></label>
-      <label><input type="radio" name="q8" value="0" required><span>В. Отождествляет цену каждой услуги с её себестоимостью.</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> Индивидуальный риск расходов распределяется внутри пула. </div>
+      <legend>8. Какие утверждения об объединении финансовых средств (pooling) верны?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Оно способствует финансовой защите при болезни</li>
+        <li>Пул может объединять участников с разными ожидаемыми медицинскими расходами</li>
+        <li>Оно распределяет индивидуальные финансовые риски внутри пула</li>
+        <li>Оно может объединять финансовые средства, поступившие от разных источников</li>
+      </ol>
+      <label><input type="radio" name="q8" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Д. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Е. Верно 1 и 3</span></label>
+      <label><input type="radio" name="q8" value="1" required><span>Ж. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Ж.</strong> Pooling объединяет средства из разных источников для распределения финансовых рисков и защиты участников от затрат на лечение. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>9. Какой стимул даёт оплата за каждую оказанную услугу при прочих равных?</legend>
-      <label><input type="radio" name="q9" value="0" required><span>А. Сокращать число оплачиваемых услуг.</span></label>
-      <label><input type="radio" name="q9" value="1" required><span>Б. Увеличивать число оплачиваемых услуг.</span></label>
-      <label><input type="radio" name="q9" value="0" required><span>В. Не учитывать объём помощи.</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ Б.</strong> Дополнительная оплачиваемая услуга приносит дополнительную выручку. </div>
+      <legend>9. Какие утверждения об оплате за отдельную медицинскую услугу верны?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Этот способ автоматически исключает индуцированный спрос</li>
+        <li>При прочих равных он стимулирует увеличение числа услуг</li>
+        <li>Дополнительная оплачиваемая услуга приносит дополнительную выручку</li>
+        <li>Он может создавать стимул к оказанию клинически необоснованных услуг</li>
+      </ol>
+      <label><input type="radio" name="q9" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q9" value="1" required><span>Д. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Е. Верно 2 и 3</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Ж. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> Поуслуговая оплата привязывает выручку к количеству оплачиваемых услуг и требует механизмов контроля обоснованности. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>10. Что оплачивает КСГ?</legend>
-      <label><input type="radio" name="q10" value="0" required><span>А. Каждую манипуляцию по отдельности.</span></label>
-      <label><input type="radio" name="q10" value="0" required><span>Б. Только факт прикрепления пациента.</span></label>
-      <label><input type="radio" name="q10" value="1" required><span>В. Законченный случай лечения по правилам классификации и тарифного соглашения.</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ В.</strong> Единица оплаты — случай лечения, отнесённый к группе по правилам. </div>
+      <legend>10. Какие утверждения об оплате стационарной помощи по КСГ верны?</legend>
+      <ol class="exam-quiz__statements">
+        <li>При фиксированном тарифе возникает стимул снижать издержки случая</li>
+        <li>Единицей оплаты является законченный случай лечения, отнесённый к группе по правилам классификации</li>
+        <li>Тариф в КСГ всегда одинаков для всех случаев независимо от группы</li>
+        <li>Каждый дополнительный койко-день автоматически оплачивается отдельно</li>
+      </ol>
+      <label><input type="radio" name="q10" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Д. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Е. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q10" value="1" required><span>Ж. Верно 1 и 2</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Ж.</strong> КСГ группируют законченные случаи по клиническим и ресурсным признакам. Фиксированный тариф стимулирует экономию ресурсов. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <div class="exam-quiz__actions" hidden>
       <button class="md-button md-button--primary" type="submit">Проверить ответы</button>
@@ -116,16 +224,16 @@ description: Восемь вариантов теста по экономике 
   <details class="exam-quiz__key">
     <summary>Ключ и объяснения</summary>
     <ol>
-      <li><strong>Ответ Б.</strong> Возможность получать доход совместима со статусом НКО при установленных законом условиях. </li>
-      <li><strong>Ответ А.</strong> Риск связан с различием в составе тех, кто заключает договор. </li>
-      <li><strong>Ответ В.</strong> После страхования меняется цена дополнительной услуги для пациента. </li>
-      <li><strong>Ответ А.</strong> Текущие поступления идут на текущие выплаты. </li>
-      <li><strong>Ответ Б.</strong> Это инструмент содействия трудоустройству. Пособие поддерживает доход в период безработицы. </li>
-      <li><strong>Ответ В.</strong> При расчёте эффекта новой работы сравнивают располагаемый доход с учётом потерянных выплат. </li>
-      <li><strong>Ответ Б.</strong> При асимметрии информации пациент зависит от совета поставщика. </li>
-      <li><strong>Ответ А.</strong> Индивидуальный риск расходов распределяется внутри пула. </li>
-      <li><strong>Ответ Б.</strong> Дополнительная оплачиваемая услуга приносит дополнительную выручку. </li>
-      <li><strong>Ответ В.</strong> Единица оплаты — случай лечения, отнесённый к группе по правилам. </li>
+      <li><strong>Ответ Е.</strong> НКО создаются для уставных целей и могут получать доход в предусмотренных законом пределах, направляя его на эти цели. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Организации и социальная сфера</a></li>
+      <li><strong>Ответ Е.</strong> Неблагоприятный отбор связан с составом страхового пула. Изменение поведения после заключения договора относится к моральному риску. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></li>
+      <li><strong>Ответ Ж.</strong> Моральный риск проявляется в изменении поведения при наличии страховой защиты. Соплатежи и контроль влияют на стимулы. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></li>
+      <li><strong>Ответ Д.</strong> Распределительная модель PAYG использует текущие доходы системы для текущих выплат и чувствительна к демографическому соотношению. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></li>
+      <li><strong>Ответ Ж.</strong> Профессиональное обучение, субсидии на найм, подбор вакансий и поддержка мобильности помогают трудоустройству и относятся к активной политике занятости. <a href="../../year-1/social-sector/">Темы 4–5 · Карта курса</a></li>
+      <li><strong>Ответ Ж.</strong> Ловушка бедности возникает, когда дополнительные заработки в значительной степени компенсируются утратой трансфертов или другими изъятиями. <a href="../../year-1/social-sector/">Темы 4–5 · Карта курса</a></li>
+      <li><strong>Ответ Ж.</strong> Пациент полагается на профессиональную рекомендацию, а финансовые стимулы поставщика могут способствовать назначению избыточной помощи. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Ж.</strong> Pooling объединяет средства из разных источников для распределения финансовых рисков и защиты участников от затрат на лечение. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Д.</strong> Поуслуговая оплата привязывает выручку к количеству оплачиваемых услуг и требует механизмов контроля обоснованности. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Ж.</strong> КСГ группируют законченные случаи по клиническим и ресурсным признакам. Фиксированный тариф стимулирует экономию ресурсов. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
     </ol>
   </details>
   </section>
@@ -133,74 +241,183 @@ description: Восемь вариантов теста по экономике 
   <h3>Тренировочный вариант 1</h3>
   <form id="social-quiz-1" class="exam-quiz">
     <fieldset>
-      <legend>1. Какой из признаков социальной сферы отражает преимущественно её ценностную специфику?</legend>
-      <label><input type="radio" name="q1" value="0" required><span>А. Высокая доля капитальных расходов</span></label>
-      <label><input type="radio" name="q1" value="1" required><span>Б. Систематические дискуссии общества о справедливости и гарантируемых правах</span></label>
-      <label><input type="radio" name="q1" value="0" required><span>В. Одинаковая организационно-правовая форма всех учреждений</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ Б.</strong> В лекции выделены услуги, положительные экстерналии и постоянное применение ценностных оценок. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></div>
+      <legend>1. Какие признаки характерны для социальной сферы по лекции Шишкина?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Общественные ценностные оценки справедливости и доступности</li>
+        <li>Обязательное исключение частных поставщиков</li>
+        <li>Преобладание услуг, непосредственно связанных с человеком</li>
+        <li>Значительные положительные внешние эффекты</li>
+      </ol>
+      <label><input type="radio" name="q1" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Д. Верно 1 и 4</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Е. Верно 2 и 3</span></label>
+      <label><input type="radio" name="q1" value="1" required><span>Ж. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Ж.</strong> В лекции выделены характер услуг, их внешние эффекты и ценностные основания деятельности. Форма собственности может различаться. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></div>
     </fieldset>
     <fieldset>
-      <legend>2. Какой аспект анализируется при изучении распределения полномочий между Минздравом и органами власти субъектов РФ?</legend>
-      <label><input type="radio" name="q2" value="0" required><span>А. Экономико-технологический</span></label>
-      <label><input type="radio" name="q2" value="0" required><span>Б. Социально-культурный</span></label>
-      <label><input type="radio" name="q2" value="1" required><span>В. Политический</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ В.</strong> Политический аспект касается распределения власти, полномочий и ответственности. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></div>
+      <legend>2. Какие утверждения о пяти аспектах анализа социальной сферы верны?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Социально-культурный аспект связан с ценностями справедливости</li>
+        <li>Экономический аспект рассматривает соотношение ресурсов и результатов</li>
+        <li>Организационно-технологический аспект рассматривает организацию процессов оказания помощи</li>
+        <li>Политический аспект исследует распределение власти и ответственности</li>
+      </ol>
+      <label><input type="radio" name="q2" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Д. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Е. Верно 3 и 4</span></label>
+      <label><input type="radio" name="q2" value="1" required><span>Ж. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Ж.</strong> Экономический аспект соотносит ресурсы и результаты, политический исследует полномочия, социально-культурный связан с ценностями, а организационно-технологический — с процессами оказания помощи. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></div>
     </fieldset>
     <fieldset>
-      <legend>3. Какой вид функции полезности дохода соответствует строгому неприятию риска?</legend>
-      <label><input type="radio" name="q3" value="1" required><span>А. Вогнутая</span></label>
-      <label><input type="radio" name="q3" value="0" required><span>Б. Линейная</span></label>
-      <label><input type="radio" name="q3" value="0" required><span>В. Выпуклая</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> При вогнутой функции полезность гарантированного среднего дохода выше ожидаемой полезности рискованного дохода. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></div>
+      <legend>3. Что соответствует строгому неприятию риска в экономической модели полезности?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Субъект при любых условиях предпочитает рискованную лотерею с тем же ожидаемым доходом</li>
+        <li>Выпуклая функция полезности дохода</li>
+        <li>Вогнутая функция полезности дохода</li>
+        <li>Полезность гарантированного среднего дохода выше ожидаемой полезности рискованной лотереи</li>
+      </ol>
+      <label><input type="radio" name="q3" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q3" value="1" required><span>Д. Верно 3 и 4</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Е. Верно 1, 2 и 3</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Ж. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> Для рискофоба действует U(E(Y)) &gt; E(U(Y)) для недегенеративной лотереи. Разница лежит в основе готовности платить за определённость. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></div>
     </fieldset>
     <fieldset>
-      <legend>4. Ставка пенсионных взносов 20%, на одного пенсионера приходится два плательщика. Каков коэффициент замещения в модели PAYG без иных доходов и расходов?</legend>
-      <label><input type="radio" name="q4" value="1" required><span>А. 40%</span></label>
-      <label><input type="radio" name="q4" value="0" required><span>Б. 20%</span></label>
-      <label><input type="radio" name="q4" value="0" required><span>В. 10%</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> Коэффициент замещения равен ставке взносов × отношению числа работников к числу пенсионеров: 0,20 × 2 = 0,40. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></div>
+      <legend>4. Ставка пенсионных взносов в модели PAYG равна 20%, плательщиков вдвое больше получателей. Какие выводы верны при отсутствии иных доходов и расходов?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Коэффициент замещения определяется исключительно доходностью ценных бумаг</li>
+        <li>Уменьшение числа плательщиков до одного на пенсионера при неизменной ставке снизит коэффициент замещения до 20%</li>
+        <li>Коэффициент замещения равен 40%</li>
+        <li>При средней зарплате 50 000 руб. средняя пенсия составит 20 000 руб.</li>
+      </ol>
+      <label><input type="radio" name="q4" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q4" value="1" required><span>Д. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Е. Верно 1 и 4</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Ж. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> β = t × Nw/Np = 0,2 × 2 = 0,4. При соотношении 1 к 1 коэффициент составит 20%. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></div>
     </fieldset>
     <fieldset>
-      <legend>5. Какой вид блага представляет медицинская операция, необходимость и качество которой пациенту трудно оценить даже после лечения?</legend>
-      <label><input type="radio" name="q5" value="1" required><span>А. Доверительное благо</span></label>
-      <label><input type="radio" name="q5" value="0" required><span>Б. Благо опыта</span></label>
-      <label><input type="radio" name="q5" value="0" required><span>В. Благо поиска</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> Доверительные блага характеризуются сохраняющимся информационным преимуществом специалиста после потребления. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>5. Какие утверждения о доверительных благах верны?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Медицинская операция может быть доверительным благом</li>
+        <li>Качество может оставаться трудным для оценки потребителем даже после потребления</li>
+        <li>Профессиональные стандарты и лицензирование помогают снижать информационную асимметрию</li>
+        <li>Потребитель всегда способен определить необходимость операции до её начала без информации специалиста</li>
+      </ol>
+      <label><input type="radio" name="q5" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q5" value="1" required><span>Д. Верно 1, 2 и 3</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Е. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Ж. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> Доверительные блага характеризуются устойчивым информационным преимуществом специалиста, поэтому институты качества особенно важны. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>6. Страховая компания старается привлекать здоровых и молодых клиентов, избегая хронически больных. Как называется явление?</legend>
-      <label><input type="radio" name="q6" value="0" required><span>А. Моральный риск</span></label>
-      <label><input type="radio" name="q6" value="0" required><span>Б. Неблагоприятный отбор со стороны клиентов</span></label>
-      <label><input type="radio" name="q6" value="1" required><span>В. Селекция рисков</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ В.</strong> Селекция рисков возникает по инициативе страховщика, заинтересованного в клиентах с низкими ожидаемыми затратами. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>6. Что характеризует селекцию рисков в медицинском страховании?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Страховщик может избегать клиентов с хроническими заболеваниями</li>
+        <li>Страховщик заинтересован привлекать клиентов с меньшими ожидаемыми расходами</li>
+        <li>Она возникает исключительно из-за предпочтений граждан до заключения договора</li>
+        <li>Выравнивание рисков способно снижать стимул к селекции</li>
+      </ol>
+      <label><input type="radio" name="q6" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q6" value="1" required><span>Д. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Е. Верно 3 и 4</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Ж. Верно 2 и 3</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> Селекция рисков исходит от страховщика. Неблагоприятный отбор связан с поведением страхующихся при различии скрытых рисков. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>7. Какие три функции лежат в основе типологии Бёма?</legend>
-      <label><input type="radio" name="q7" value="0" required><span>А. Профилактика, лечение, реабилитация</span></label>
-      <label><input type="radio" name="q7" value="1" required><span>Б. Предоставление услуг, финансирование, регулирование</span></label>
-      <label><input type="radio" name="q7" value="0" required><span>В. Сбор налогов, индексация пособий, контроль занятости</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ Б.</strong> Типология различает доминирующих акторов в предоставлении, финансировании и регулировании. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>7. Какие функции составляют триаду классификации систем здравоохранения по Бёму?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Определение индивидуальных клинических диагнозов</li>
+        <li>Предоставление медицинских услуг</li>
+        <li>Финансирование</li>
+        <li>Регулирование</li>
+      </ol>
+      <label><input type="radio" name="q7" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Д. Верно 1 и 4</span></label>
+      <label><input type="radio" name="q7" value="1" required><span>Е. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Ж. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Е.</strong> Типология Бёма оценивает доминирующих акторов в предоставлении, финансировании и регулировании. Клинический диагноз не является её функциональной осью. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>8. В какой функции по Куцину непосредственно происходит оплата поставщиков медицинской помощи?</legend>
-      <label><input type="radio" name="q8" value="0" required><span>А. Pooling — объединение средств</span></label>
-      <label><input type="radio" name="q8" value="1" required><span>Б. Purchasing — закупка</span></label>
-      <label><input type="radio" name="q8" value="0" required><span>В. Revenue Collection — сбор средств</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ Б.</strong> Закупка определяет, что, у кого и какими способами оплачивается. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>8. Какие утверждения о закупке медицинской помощи (purchasing) верны?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Закупка может включать выбор способов оплаты поставщиков</li>
+        <li>Закупка полностью совпадает с формированием финансового пула</li>
+        <li>Покупатель медицинской помощи не влияет на стимулы поставщиков даже при выборе способа оплаты</li>
+        <li>Закупка определяет, у каких поставщиков приобретается помощь</li>
+      </ol>
+      <label><input type="radio" name="q8" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q8" value="1" required><span>Д. Верно 1 и 4</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Е. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Ж. Верно 3 и 4</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> Purchasing преобразует аккумулированные средства в оплату помощи и формирует стимулы для поставщиков. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>9. Какой стимул создаёт оплата стационара за койко-день при прочих равных?</legend>
-      <label><input type="radio" name="q9" value="1" required><span>А. Увеличивать длительность госпитализации</span></label>
-      <label><input type="radio" name="q9" value="0" required><span>Б. Привлекать больше прикрепленных жителей</span></label>
-      <label><input type="radio" name="q9" value="0" required><span>В. Сокращать длительность госпитализации</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> При оплате каждого койко-дня дополнительный день приносит дополнительную выручку. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>9. Какие утверждения об оплате стационарной помощи за койко-день верны?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Метод автоматически устраняет риск затягивания госпитализации</li>
+        <li>При прочих равных метод может стимулировать более длительное пребывание в стационаре</li>
+        <li>В отличие от фиксированной оплаты случая, выручка при данном тарифе зависит от числа койко-дней</li>
+        <li>Каждый оплачиваемый день госпитализации приносит выручку</li>
+      </ol>
+      <label><input type="radio" name="q9" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q9" value="1" required><span>Д. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Е. Верно 2 и 4</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Ж. Верно 1, 2 и 3</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> Ретроспективная оплата койко-дней связывает доход с днями лечения и может стимулировать увеличение продолжительности госпитализации. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>10. Какой показатель лучше отражает финансовую защиту населения при оценке реформы финансирования здравоохранения?</legend>
-      <label><input type="radio" name="q10" value="0" required><span>А. Количество медицинских специальностей</span></label>
-      <label><input type="radio" name="q10" value="0" required><span>Б. Число ведомственных приказов</span></label>
-      <label><input type="radio" name="q10" value="1" required><span>В. Доля домохозяйств с катастрофическими расходами на медпомощь</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ В.</strong> Катастрофические расходы характеризуют финансовые последствия болезни для семей. <a href="../../year-1/social-sector/">Темы 8–9 · Карта курса и семинары</a></div>
+      <legend>10. Какие показатели характеризуют финансовую защиту населения от медицинских расходов?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Доля домохозяйств, обедневших вследствие прямых медицинских платежей</li>
+        <li>Число ведомственных приказов</li>
+        <li>Доля домохозяйств с катастрофическими расходами на медицинскую помощь</li>
+        <li>Число государственных и муниципальных медицинских организаций</li>
+      </ol>
+      <label><input type="radio" name="q10" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Д. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Е. Верно 2 и 4</span></label>
+      <label><input type="radio" name="q10" value="1" required><span>Ж. Верно 1 и 3</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Ж.</strong> Финансовая защита оценивается по тяжести медицинских расходов для домохозяйств, включая катастрофические и обедняющие траты. Количество приказов или организаций не измеряет финансовую нагрузку. <a href="../../year-1/social-sector/">Темы 8–9 · Карта курса и семинары</a></div>
     </fieldset>
     <div class="exam-quiz__actions" hidden>
       <button class="md-button md-button--primary" type="submit">Проверить ответы</button>
@@ -211,16 +428,16 @@ description: Восемь вариантов теста по экономике 
   <details class="exam-quiz__key">
     <summary>Ключ и объяснения</summary>
     <ol>
-      <li><strong>Ответ Б.</strong> В лекции выделены услуги, положительные экстерналии и постоянное применение ценностных оценок. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></li>
-      <li><strong>Ответ В.</strong> Политический аспект касается распределения власти, полномочий и ответственности. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></li>
-      <li><strong>Ответ А.</strong> При вогнутой функции полезность гарантированного среднего дохода выше ожидаемой полезности рискованного дохода. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></li>
-      <li><strong>Ответ А.</strong> Коэффициент замещения равен ставке взносов × отношению числа работников к числу пенсионеров: 0,20 × 2 = 0,40. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></li>
-      <li><strong>Ответ А.</strong> Доверительные блага характеризуются сохраняющимся информационным преимуществом специалиста после потребления. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ В.</strong> Селекция рисков возникает по инициативе страховщика, заинтересованного в клиентах с низкими ожидаемыми затратами. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ Б.</strong> Типология различает доминирующих акторов в предоставлении, финансировании и регулировании. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ Б.</strong> Закупка определяет, что, у кого и какими способами оплачивается. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ А.</strong> При оплате каждого койко-дня дополнительный день приносит дополнительную выручку. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ В.</strong> Катастрофические расходы характеризуют финансовые последствия болезни для семей. <a href="../../year-1/social-sector/">Темы 8–9 · Карта курса и семинары</a></li>
+      <li><strong>Ответ Ж.</strong> В лекции выделены характер услуг, их внешние эффекты и ценностные основания деятельности. Форма собственности может различаться. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></li>
+      <li><strong>Ответ Ж.</strong> Экономический аспект соотносит ресурсы и результаты, политический исследует полномочия, социально-культурный связан с ценностями, а организационно-технологический — с процессами оказания помощи. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></li>
+      <li><strong>Ответ Д.</strong> Для рискофоба действует U(E(Y)) &gt; E(U(Y)) для недегенеративной лотереи. Разница лежит в основе готовности платить за определённость. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></li>
+      <li><strong>Ответ Д.</strong> β = t × Nw/Np = 0,2 × 2 = 0,4. При соотношении 1 к 1 коэффициент составит 20%. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></li>
+      <li><strong>Ответ Д.</strong> Доверительные блага характеризуются устойчивым информационным преимуществом специалиста, поэтому институты качества особенно важны. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Д.</strong> Селекция рисков исходит от страховщика. Неблагоприятный отбор связан с поведением страхующихся при различии скрытых рисков. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Е.</strong> Типология Бёма оценивает доминирующих акторов в предоставлении, финансировании и регулировании. Клинический диагноз не является её функциональной осью. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Д.</strong> Purchasing преобразует аккумулированные средства в оплату помощи и формирует стимулы для поставщиков. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Д.</strong> Ретроспективная оплата койко-дней связывает доход с днями лечения и может стимулировать увеличение продолжительности госпитализации. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Ж.</strong> Финансовая защита оценивается по тяжести медицинских расходов для домохозяйств, включая катастрофические и обедняющие траты. Количество приказов или организаций не измеряет финансовую нагрузку. <a href="../../year-1/social-sector/">Темы 8–9 · Карта курса и семинары</a></li>
     </ol>
   </details>
   </section>
@@ -228,74 +445,183 @@ description: Восемь вариантов теста по экономике 
   <h3>Тренировочный вариант 2</h3>
   <form id="social-quiz-2" class="exam-quiz">
     <fieldset>
-      <legend>1. Какой принцип справедливости предполагает одинаковый объём и качество помощи при одинаковых медицинских потребностях?</legend>
-      <label><input type="radio" name="q1" value="0" required><span>А. Вертикальная справедливость</span></label>
-      <label><input type="radio" name="q1" value="0" required><span>Б. Меритократическая справедливость</span></label>
-      <label><input type="radio" name="q1" value="1" required><span>В. Горизонтальная справедливость</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ В.</strong> Горизонтальный принцип требует равного обращения при равной медицинской нуждаемости. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></div>
+      <legend>1. Какие утверждения о горизонтальной справедливости в здравоохранении верны?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Помощь распределяется пропорционально общественным заслугам</li>
+        <li>При сопоставимых доходах и потребностях финансовая нагрузка должна быть равной</li>
+        <li>При разной тяжести состояния допустима разная помощь соразмерно потребности</li>
+        <li>При одинаковых медицинских потребностях пациенты должны получать сопоставимую помощь</li>
+      </ol>
+      <label><input type="radio" name="q1" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Д. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Е. Верно 2 и 3</span></label>
+      <label><input type="radio" name="q1" value="1" required><span>Ж. Верно 2 и 4</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Ж.</strong> Горизонтальная справедливость предполагает равное обращение при равных условиях. Соразмерное различие при разных потребностях относится к вертикальной справедливости. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></div>
     </fieldset>
     <fieldset>
-      <legend>2. Что характерно для финансирования казённого учреждения в классификации лекции?</legend>
-      <label><input type="radio" name="q2" value="1" required><span>А. Финансирование по бюджетной смете</span></label>
-      <label><input type="radio" name="q2" value="0" required><span>Б. Субсидия на госзадание как основной механизм</span></label>
-      <label><input type="radio" name="q2" value="0" required><span>В. Свободное формирование бюджета за счёт выпуска акций</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> Казённые учреждения финансируются на основе бюджетной сметы. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></div>
+      <legend>2. Какие особенности характерны для казённого учреждения в сравнительной типологии лекции?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Доходы от приносящей доход деятельности зачисляются в соответствующий бюджет</li>
+        <li>Субсидия на госзадание как основной механизм вместо сметы</li>
+        <li>Казённое учреждение является коммерческой организацией, распределяющей прибыль между акционерами</li>
+        <li>Финансирование по бюджетной смете</li>
+      </ol>
+      <label><input type="radio" name="q2" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Д. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q2" value="1" required><span>Е. Верно 1 и 4</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Ж. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Е.</strong> Казённые учреждения финансируются по бюджетной смете; их доходы учитываются в соответствующем бюджете. Субсидии на государственное задание характерны для БУ и АУ, а распределение прибыли между акционерами — для коммерческих организаций. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></div>
     </fieldset>
     <fieldset>
-      <legend>3. Ожидаемый доход 800, гарантированный эквивалент 650. Какова цена определённости?</legend>
-      <label><input type="radio" name="q3" value="1" required><span>А. 150</span></label>
-      <label><input type="radio" name="q3" value="0" required><span>Б. 650</span></label>
-      <label><input type="radio" name="q3" value="0" required><span>В. 800</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> Цена определённости — разница между ожидаемым доходом и гарантированным эквивалентом. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></div>
+      <legend>3. Ожидаемый доход равен 800, его гарантированный эквивалент — 650. Какие утверждения верны?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Цена определённости составляет 150</li>
+        <li>Цена определённости равна ожидаемому доходу минус гарантированный эквивалент</li>
+        <li>Рискофобу безразлично, получить гарантированные 800 или лотерею с ожидаемым доходом 800</li>
+        <li>Гарантированные 650 дают субъекту такую же полезность, как рассматриваемая лотерея</li>
+      </ol>
+      <label><input type="radio" name="q3" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q3" value="1" required><span>Д. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Е. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Ж. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> Цена определённости равна 800 − 650 = 150. Гарантированный эквивалент даёт ту же полезность, что и рискованная ситуация. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></div>
     </fieldset>
     <fieldset>
-      <legend>4. Какой риск особенно важен для накопительной пенсионной системы?</legend>
-      <label><input type="radio" name="q4" value="1" required><span>А. Падение реальной стоимости инвестированных накоплений</span></label>
-      <label><input type="radio" name="q4" value="0" required><span>Б. Увеличение текущего числа пенсионеров при неизменных взносах работников в распределительном фонде</span></label>
-      <label><input type="radio" name="q4" value="0" required><span>В. Увеличение числа больничных касс</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> Накопительная система зависит от доходности активов, инфляции и инвестиционных рисков. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></div>
+      <legend>4. Какие риски и свойства характеризуют накопительную пенсионную модель?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Зависимость реальной стоимости накоплений от инфляции</li>
+        <li>Чувствительность к доходности инвестиционных активов</li>
+        <li>Зависимость будущей пенсии от накопленных взносов и доходности</li>
+        <li>Финансирование текущих пенсий исключительно за счёт взносов текущих работников</li>
+      </ol>
+      <label><input type="radio" name="q4" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Д. Верно 1 и 3</span></label>
+      <label><input type="radio" name="q4" value="1" required><span>Е. Верно 1, 2 и 3</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Ж. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Е.</strong> В накопительной системе взносы капитализируются, поэтому важны инвестиционная доходность и сохранение покупательной способности. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></div>
     </fieldset>
     <fieldset>
-      <legend>5. Какой пример иллюстрирует положительный внешний эффект медицинской услуги?</legend>
-      <label><input type="radio" name="q5" value="0" required><span>А. Пациент оплачивает назначенный анализ</span></label>
-      <label><input type="radio" name="q5" value="0" required><span>Б. Медицинская организация арендует помещение</span></label>
-      <label><input type="radio" name="q5" value="1" required><span>В. Вакцинация снижает вероятность заражения окружающих</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ В.</strong> Помимо привитого человека выгоду от снижения распространения инфекции получает общество. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>5. Какие примеры отражают положительные внешние эффекты медицинской помощи?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Вакцинация снижает вероятность заражения окружающих</li>
+        <li>Пациент оплачивает анализ в кассе клиники</li>
+        <li>Лечение заразного заболевания уменьшает риск передачи возбудителя другим людям</li>
+        <li>Снижение индивидуальных расходов пациента без изменений благосостояния третьих лиц</li>
+      </ol>
+      <label><input type="radio" name="q5" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Д. Верно 2 и 4</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Е. Верно 1 и 2</span></label>
+      <label><input type="radio" name="q5" value="1" required><span>Ж. Верно 1 и 3</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Ж.</strong> Положительная экстерналия означает выгоду для третьих лиц, которая не полностью отражается в цене услуги. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>6. Как называется механизм, при котором страховщик с более тяжёлым контингентом получает дополнительное финансирование?</legend>
-      <label><input type="radio" name="q6" value="0" required><span>А. Франшиза</span></label>
-      <label><input type="radio" name="q6" value="0" required><span>Б. Оплата за койко-день</span></label>
-      <label><input type="radio" name="q6" value="1" required><span>В. Выравнивание рисков (risk adjustment)</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ В.</strong> Риск-корректированные выплаты уменьшают стимул избегать дорогих пациентов. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>6. Какие утверждения о выравнивании рисков (risk adjustment) верны?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Оно снижает экономический стимул уклоняться от страхования пациентов с высоким риском</li>
+        <li>Его цель — поощрять страховщиков отбирать только здоровых клиентов</li>
+        <li>Оно предназначено для сохранения одинаковых выплат страховщикам независимо от рискового состава</li>
+        <li>Оно может учитывать возраст и состояние здоровья при распределении средств</li>
+      </ol>
+      <label><input type="radio" name="q6" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q6" value="1" required><span>Д. Верно 1 и 4</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Е. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Ж. Верно 2 и 3</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> Выравнивание рисков может учитывать возраст и состояние здоровья при распределении ресурсов и снижает стимулы к отбору здоровых клиентов. Выплаты с учётом риска различаются. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>7. Какой тип системы в классификации Бёма характеризуется преимущественно государственными финансированием и регулированием при частном предоставлении услуг?</legend>
-      <label><input type="radio" name="q7" value="0" required><span>А. Частная система здравоохранения</span></label>
-      <label><input type="radio" name="q7" value="1" required><span>Б. Национальное медицинское страхование</span></label>
-      <label><input type="radio" name="q7" value="0" required><span>В. Национальная медицинская служба</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ Б.</strong> В типологии лекции это модель национального медицинского страхования. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>7. Что характеризует национальное медицинское страхование в типологии Бёма, приведённой на лекции?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Преимущественно частное предоставление услуг</li>
+        <li>Полностью частное финансирование и регулирование</li>
+        <li>Доминирующее государственное финансирование</li>
+        <li>Доминирующее государственное регулирование</li>
+      </ol>
+      <label><input type="radio" name="q7" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Д. Верно 1 и 2</span></label>
+      <label><input type="radio" name="q7" value="1" required><span>Е. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Ж. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Е.</strong> В данной классификации национальное медицинское страхование сочетает государственные функции финансирования и регулирования с частными поставщиками. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>8. Какова основная особенность подушевой оплаты поликлиники?</legend>
-      <label><input type="radio" name="q8" value="0" required><span>А. Оплата каждого дня пребывания пациента в стационаре</span></label>
-      <label><input type="radio" name="q8" value="1" required><span>Б. Фиксированная оплата за прикреплённого человека за период</span></label>
-      <label><input type="radio" name="q8" value="0" required><span>В. Оплата каждого диагностического теста по отдельности</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ Б.</strong> Доход зависит от числа прикреплённых людей; объём отдельных визитов сам по себе его не увеличивает. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>8. Какие утверждения о подушевой оплате амбулаторной помощи верны?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Каждый дополнительный визит неизбежно приносит отдельную выручку по базовому подушевому нормативу</li>
+        <li>Без контроля качества возможен риск недооказания помощи</li>
+        <li>Метод может стимулировать профилактику и рациональное использование ресурсов</li>
+        <li>Финансирование определяется числом прикреплённых людей и установленным нормативом</li>
+      </ol>
+      <label><input type="radio" name="q8" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q8" value="1" required><span>Д. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Е. Верно 1 и 3</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Ж. Верно 2 и 3</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> Подушевой норматив обычно фиксирует финансирование за прикреплённого человека на период. Это даёт стимулы к экономии, с которыми связан риск недооказания. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>9. Какой вид ДМС покрывает услуги или платежи, исключённые из государственного пакета гарантий?</legend>
-      <label><input type="radio" name="q9" value="1" required><span>А. Дополняющее (complementary)</span></label>
-      <label><input type="radio" name="q9" value="0" required><span>Б. Добавляющее (supplementary)</span></label>
-      <label><input type="radio" name="q9" value="0" required><span>В. Замещающее (substitutive)</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> Дополняющая страховка расширяет охват базового пакета или компенсирует соплатежи. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>9. Какие утверждения о моделях добровольного медицинского страхования верны?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Дополняющее ДМС может покрывать услуги, не включённые в государственный пакет</li>
+        <li>Добавляющее ДМС может обеспечивать более быстрый доступ к услугам базового пакета</li>
+        <li>Добавляющее покрытие и дополняющее покрытие различаются по характеру услуг и сервиса, предоставляемых застрахованному</li>
+        <li>Замещающее ДМС полностью или частично заменяет государственное страховое покрытие</li>
+      </ol>
+      <label><input type="radio" name="q9" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Д. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Е. Верно 1 и 4</span></label>
+      <label><input type="radio" name="q9" value="1" required><span>Ж. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Ж.</strong> Классификация различает ДМС по отношению к государственному пакету: расширение покрытия, дополнительный доступ и замещение. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>10. Человек теряет работу и получает временную денежную выплату. К какой политике занятости относится выплата?</legend>
-      <label><input type="radio" name="q10" value="0" required><span>А. Структурная промышленная</span></label>
-      <label><input type="radio" name="q10" value="1" required><span>Б. Пассивная</span></label>
-      <label><input type="radio" name="q10" value="0" required><span>В. Активная</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ Б.</strong> Пособие компенсирует потерю дохода. Активные меры направлены на содействие трудоустройству. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Темы 4–5 · Социальная помощь и занятость</a></div>
+      <legend>10. Какие утверждения о пассивной политике занятости верны?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Пассивные меры преимущественно поддерживают доход в период безработицы</li>
+        <li>Пособие по безработице помогает временно компенсировать потерю дохода</li>
+        <li>Субсидия на переезд к найденной работе является типичной пассивной мерой</li>
+        <li>Профессиональная переподготовка является типичной пассивной мерой</li>
+      </ol>
+      <label><input type="radio" name="q10" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Д. Верно 3 и 4</span></label>
+      <label><input type="radio" name="q10" value="1" required><span>Е. Верно 1 и 2</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Ж. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Е.</strong> Пассивные меры смягчают последствия потери работы. Переподготовка и поддержка трудовой мобильности относятся к активной политике. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Темы 4–5 · Социальная помощь и занятость</a></div>
     </fieldset>
     <div class="exam-quiz__actions" hidden>
       <button class="md-button md-button--primary" type="submit">Проверить ответы</button>
@@ -306,16 +632,16 @@ description: Восемь вариантов теста по экономике 
   <details class="exam-quiz__key">
     <summary>Ключ и объяснения</summary>
     <ol>
-      <li><strong>Ответ В.</strong> Горизонтальный принцип требует равного обращения при равной медицинской нуждаемости. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></li>
-      <li><strong>Ответ А.</strong> Казённые учреждения финансируются на основе бюджетной сметы. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></li>
-      <li><strong>Ответ А.</strong> Цена определённости — разница между ожидаемым доходом и гарантированным эквивалентом. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></li>
-      <li><strong>Ответ А.</strong> Накопительная система зависит от доходности активов, инфляции и инвестиционных рисков. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></li>
-      <li><strong>Ответ В.</strong> Помимо привитого человека выгоду от снижения распространения инфекции получает общество. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ В.</strong> Риск-корректированные выплаты уменьшают стимул избегать дорогих пациентов. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ Б.</strong> В типологии лекции это модель национального медицинского страхования. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ Б.</strong> Доход зависит от числа прикреплённых людей; объём отдельных визитов сам по себе его не увеличивает. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ А.</strong> Дополняющая страховка расширяет охват базового пакета или компенсирует соплатежи. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ Б.</strong> Пособие компенсирует потерю дохода. Активные меры направлены на содействие трудоустройству. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Темы 4–5 · Социальная помощь и занятость</a></li>
+      <li><strong>Ответ Ж.</strong> Горизонтальная справедливость предполагает равное обращение при равных условиях. Соразмерное различие при разных потребностях относится к вертикальной справедливости. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></li>
+      <li><strong>Ответ Е.</strong> Казённые учреждения финансируются по бюджетной смете; их доходы учитываются в соответствующем бюджете. Субсидии на государственное задание характерны для БУ и АУ, а распределение прибыли между акционерами — для коммерческих организаций. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></li>
+      <li><strong>Ответ Д.</strong> Цена определённости равна 800 − 650 = 150. Гарантированный эквивалент даёт ту же полезность, что и рискованная ситуация. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></li>
+      <li><strong>Ответ Е.</strong> В накопительной системе взносы капитализируются, поэтому важны инвестиционная доходность и сохранение покупательной способности. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></li>
+      <li><strong>Ответ Ж.</strong> Положительная экстерналия означает выгоду для третьих лиц, которая не полностью отражается в цене услуги. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Д.</strong> Выравнивание рисков может учитывать возраст и состояние здоровья при распределении ресурсов и снижает стимулы к отбору здоровых клиентов. Выплаты с учётом риска различаются. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Е.</strong> В данной классификации национальное медицинское страхование сочетает государственные функции финансирования и регулирования с частными поставщиками. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Д.</strong> Подушевой норматив обычно фиксирует финансирование за прикреплённого человека на период. Это даёт стимулы к экономии, с которыми связан риск недооказания. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Ж.</strong> Классификация различает ДМС по отношению к государственному пакету: расширение покрытия, дополнительный доступ и замещение. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Е.</strong> Пассивные меры смягчают последствия потери работы. Переподготовка и поддержка трудовой мобильности относятся к активной политике. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Темы 4–5 · Социальная помощь и занятость</a></li>
     </ol>
   </details>
   </section>
@@ -323,74 +649,184 @@ description: Восемь вариантов теста по экономике 
   <h3>Тренировочный вариант 3</h3>
   <form id="social-quiz-3" class="exam-quiz">
     <fieldset>
-      <legend>1. Какой показатель характеризует экономическую эффективность медицинской программы?</legend>
-      <label><input type="radio" name="q1" value="1" required><span>А. Стоимость одного дополнительно сохранённого QALY</span></label>
-      <label><input type="radio" name="q1" value="0" required><span>Б. Доля сотрудников, знакомых с приказом</span></label>
-      <label><input type="radio" name="q1" value="0" required><span>В. Число получателей услуги независимо от затрат</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> Экономическая эффективность сопоставляет затраченные ресурсы и результат. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></div>
+      <legend>1. Какие показатели позволяют судить об экономической эффективности медицинской программы?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Количество пациентов, получивших помощь, без сопоставления с затратами</li>
+        <li>Затраты на один предотвращённый случай заболевания</li>
+        <li>Число проведённых мероприятий без учёта затрат</li>
+        <li>Стоимость одного дополнительно сохранённого QALY</li>
+      </ol>
+      <label><input type="radio" name="q1" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Д. Верно 2 и 3</span></label>
+      <label><input type="radio" name="q1" value="1" required><span>Е. Верно 2 и 4</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Ж. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Е.</strong> Экономическая эффективность соотносит затраты с результатом. Простое число мероприятий характеризует объём деятельности или результативность. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></div>
     </fieldset>
     <fieldset>
-      <legend>2. Какой орган управления особенно характерен для автономного учреждения в рассмотренной типологии?</legend>
-      <label><input type="radio" name="q2" value="1" required><span>А. Наблюдательный совет</span></label>
-      <label><input type="radio" name="q2" value="0" required><span>Б. Федеральное казначейство как высший орган управления</span></label>
-      <label><input type="radio" name="q2" value="0" required><span>В. Общее собрание акционеров</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> В сравнительной таблице КУ, БУ и АУ наблюдательный совет выделен у автономного учреждения. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></div>
+      <legend>2. Какие элементы характерны для автономного учреждения в сравнительной модели лекции?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Право на самостоятельное распоряжение доходами от приносящей доход деятельности в предусмотренных пределах</li>
+        <li>Отсутствие возможности получать доход от платной деятельности</li>
+        <li>Субсидия на выполнение государственного задания</li>
+        <li>Наблюдательный совет</li>
+      </ol>
+      <label><input type="radio" name="q2" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q2" value="1" required><span>Д. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Е. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Ж. Верно 1, 2 и 3</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> АУ сочетает более широкую автономию с государственным заданием и наблюдательным советом. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></div>
     </fieldset>
     <fieldset>
-      <legend>3. Вероятность страхового события 10%, убыток 50 000 руб. Какова актуарно справедливая нетто-премия?</legend>
-      <label><input type="radio" name="q3" value="0" required><span>А. 500 руб.</span></label>
-      <label><input type="radio" name="q3" value="1" required><span>Б. 5 000 руб.</span></label>
-      <label><input type="radio" name="q3" value="0" required><span>В. 50 000 руб.</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ Б.</strong> Математическое ожидание выплаты равно 0,10 × 50 000 = 5 000 руб. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></div>
+      <legend>3. Вероятность страхового события 10%, ущерб 50 000 руб. Какие утверждения верны в простой актуарной модели?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Нетто-премия без нагрузки равна 5 000 руб.</li>
+        <li>Нетто-премия равна максимальному возможному ущербу в любом случае</li>
+        <li>Если нагрузка составляет 20% нетто-премии, брутто-премия составляет 6 000 руб.</li>
+        <li>Математическое ожидание ущерба равно 5 000 руб.</li>
+      </ol>
+      <label><input type="radio" name="q3" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q3" value="1" required><span>Д. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Е. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Ж. Верно 3 и 4</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> Ожидаемая выплата = 0,1 × 50 000 = 5 000 руб. С нагрузкой 20% брутто-премия равна 6 000 руб. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></div>
     </fieldset>
     <fieldset>
-      <legend>4. Как изменится коэффициент замещения в простой модели PAYG при снижении числа работников на одного пенсионера и постоянной ставке взносов?</legend>
-      <label><input type="radio" name="q4" value="0" required><span>А. Останется прежним</span></label>
-      <label><input type="radio" name="q4" value="0" required><span>Б. Вырастет</span></label>
-      <label><input type="radio" name="q4" value="1" required><span>В. Снизится</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ В.</strong> По формуле β = t × Nw/Np снижение отношения работников к пенсионерам уменьшает β. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></div>
+      <legend>4. Что происходит при уменьшении отношения числа плательщиков к числу пенсионеров в PAYG при неизменной ставке взносов?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Для сохранения прежнего коэффициента может потребоваться дополнительное финансирование</li>
+        <li>Снижается равновесный коэффициент замещения при прочих равных</li>
+        <li>Повышение ставки взноса или увеличение числа занятых может помочь восстановить баланс</li>
+        <li>Доходы системы гарантированно растут быстрее выплат</li>
+      </ol>
+      <label><input type="radio" name="q4" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Д. Верно 1 и 4</span></label>
+      <label><input type="radio" name="q4" value="1" required><span>Е. Верно 1, 2 и 3</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Ж. Верно 2 и 3</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Е.</strong> β = t × Nw/Np. Сокращение относительного числа плательщиков создаёт давление на баланс и требует изменения иных параметров для сохранения выплат. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></div>
     </fieldset>
     <fieldset>
-      <legend>5. Какой пример описывает индуцированный поставщиком спрос?</legend>
-      <label><input type="radio" name="q5" value="0" required><span>А. Покупатель заключает договор с известной ему страховой компанией</span></label>
-      <label><input type="radio" name="q5" value="0" required><span>Б. Пациент сам выбирает аптеку после получения рецепта</span></label>
-      <label><input type="radio" name="q5" value="1" required><span>В. Врач заказывает клинически необоснованные дополнительные исследования, увеличивая выручку</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ В.</strong> Индуцирование спроса основано на возможности поставщика влиять на медицинские решения пациента. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>5. Что характеризует индуцированный поставщиком спрос в медицине?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Информационное превосходство медицинского специалиста</li>
+        <li>Возможная связь с финансовой заинтересованностью поставщика в дополнительных услугах</li>
+        <li>Наличие у пациента возможности оценить необходимость каждой процедуры независимо от врача</li>
+        <li>Клинически необоснованное увеличение объёма назначенных услуг</li>
+      </ol>
+      <label><input type="radio" name="q5" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Д. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q5" value="1" required><span>Е. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Ж. Верно 3 и 4</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Е.</strong> Индуцирование спроса возникает, когда поставщик использует влияние на решение пациента в том числе при финансовой заинтересованности в увеличении объёма помощи. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>6. Какой инструмент предполагает оплату застрахованным первоначальной оговорённой суммы медицинских затрат?</legend>
-      <label><input type="radio" name="q6" value="0" required><span>А. Корпоративное страхование</span></label>
-      <label><input type="radio" name="q6" value="0" required><span>Б. Риск-корректированное подушевое распределение</span></label>
-      <label><input type="radio" name="q6" value="1" required><span>В. Франшиза</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ В.</strong> Франшиза обозначает часть затрат, которую оплачивает сам застрахованный до покрытия остальных расходов по условиям полиса. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>6. Какие утверждения о страховой франшизе верны в модели, рассмотренной на лекции?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Франшиза полностью устраняет моральный риск и не влияет на доступность помощи</li>
+        <li>Она является механизмом выравнивания рисков между страховщиками</li>
+        <li>Она может возлагать на пациента первоначальную сумму расходов до начала покрытия</li>
+        <li>Она меняет ценовой сигнал для застрахованного при обращении за помощью</li>
+      </ol>
+      <label><input type="radio" name="q6" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q6" value="1" required><span>Д. Верно 3 и 4</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Е. Верно 1, 2 и 3</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Ж. Верно 1 и 4</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> Франшиза увеличивает долю затрат, которую оплачивает сам пациент, и влияет на его решения о потреблении помощи. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>7. Какая модель финансирования здравоохранения использует целевые страховые взносы как характерный источник дохода?</legend>
-      <label><input type="radio" name="q7" value="1" required><span>А. Социальное медицинское страхование</span></label>
-      <label><input type="radio" name="q7" value="0" required><span>Б. Модель с исключительно прямой оплатой пациентов</span></label>
-      <label><input type="radio" name="q7" value="0" required><span>В. Классическая национальная служба, финансируемая общими налогами</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> Для модели социального медицинского страхования характерны целевые страховые взносы. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>7. Что характерно для модели социального медицинского страхования?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Институциональное разделение покупателя и поставщика помощи во многих страховых системах</li>
+        <li>Объединение средств в страховых фондах</li>
+        <li>Полное отсутствие регулирующей роли государства</li>
+        <li>Значительная роль целевых страховых взносов</li>
+      </ol>
+      <label><input type="radio" name="q7" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Д. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Е. Верно 1 и 2</span></label>
+      <label><input type="radio" name="q7" value="1" required><span>Ж. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Ж.</strong> Страховые взносы и страховые пулы являются характерными элементами системы. Государство регулирует её и может участвовать в финансировании. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>8. Какая функция финансирования отвечает за поступление налогов, страховых взносов и других доходов?</legend>
-      <label><input type="radio" name="q8" value="0" required><span>А. Provision — предоставление помощи</span></label>
-      <label><input type="radio" name="q8" value="1" required><span>Б. Revenue Collection — формирование средств</span></label>
-      <label><input type="radio" name="q8" value="0" required><span>В. Purchasing — закупка</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ Б.</strong> Сбор средств определяет источники поступлений и способы их мобилизации. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>8. Что относится к функции формирования финансовых средств (revenue collection)?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Непосредственная оплата стационару законченного случая лечения</li>
+        <li>Мобилизация целевых страховых взносов</li>
+        <li>Ресурсы привлекаются только через добровольные пожертвования независимо от типа системы</li>
+        <li>Мобилизация средств через налоги</li>
+      </ol>
+      <label><input type="radio" name="q8" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Д. Верно 1 и 3</span></label>
+      <label><input type="radio" name="q8" value="1" required><span>Е. Верно 2 и 4</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Ж. Верно 1 и 4</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Е.</strong> Revenue collection отвечает за поступление средств в систему, в том числе из налогов и целевых взносов. Оплата стационару относится к закупке. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>9. Какой способ оплаты стационара предусматривает согласованный годовой лимит финансирования для выполнения планового объёма помощи?</legend>
-      <label><input type="radio" name="q9" value="0" required><span>А. Оплата за отдельную услугу</span></label>
-      <label><input type="radio" name="q9" value="1" required><span>Б. Глобальный бюджет</span></label>
-      <label><input type="radio" name="q9" value="0" required><span>В. Оплата за койко-день</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ Б.</strong> Глобальный бюджет фиксирует общий объём финансирования за определённый период. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>9. Какие утверждения о глобальном бюджете стационара верны?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Он может использоваться для сдерживания роста суммарных расходов</li>
+        <li>Глобальный бюджет сам по себе гарантирует сохранение качества и всех необходимых объёмов помощи</li>
+        <li>Он связывает дополнительную выручку исключительно с каждым дополнительным койко-днём</li>
+        <li>Он может устанавливать согласованный лимит финансирования на период</li>
+      </ol>
+      <label><input type="radio" name="q9" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Д. Верно 1, 2 и 3</span></label>
+      <label><input type="radio" name="q9" value="1" required><span>Е. Верно 1 и 4</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Ж. Верно 1 и 2</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Е.</strong> Глобальный бюджет фиксирует общий объём финансирования. Его финансовые стимулы должны сопровождаться контролем доступности и качества. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>10. Какая функциональная область, согласно лекции Шишкина, сохраняет наиболее существенные различия бюджетных и страховых систем при их сближении?</legend>
-      <label><input type="radio" name="q10" value="1" required><span>А. Объединение средств (pooling)</span></label>
-      <label><input type="radio" name="q10" value="0" required><span>Б. Использование отдельных способов оплаты поставщиков</span></label>
-      <label><input type="radio" name="q10" value="0" required><span>В. Закупка помощи (purchasing)</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> Лекция указывает на сближение в сборе и закупке средств при различиях организации пулов. <a href="../../year-1/social-sector/">Темы 8–9 · Карта курса и семинары</a></div>
+      <legend>10. В каких функциях, согласно лекции, наблюдается сближение страховых и бюджетных систем здравоохранения?</legend>
+      <ol class="exam-quiz__statements">
+        <li>В использовании сходных контрактных механизмов оплаты поставщиков</li>
+        <li>В сборе средств через рост роли бюджетных трансфертов в ОМС</li>
+        <li>В полном исчезновении различий в организации пулов</li>
+        <li>В закупке и способах оплаты помощи, например при использовании КСГ</li>
+      </ol>
+      <label><input type="radio" name="q10" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Д. Верно 1, 2 и 3</span></label>
+      <label><input type="radio" name="q10" value="1" required><span>Е. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Ж. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Е.</strong> Конвергенция особенно характерна для сбора и закупки. Институциональная организация объединения средств остаётся существенной областью различий. <a href="../../year-1/social-sector/">Темы 8–9 · Карта курса и семинары</a></div>
     </fieldset>
     <div class="exam-quiz__actions" hidden>
       <button class="md-button md-button--primary" type="submit">Проверить ответы</button>
@@ -401,16 +837,16 @@ description: Восемь вариантов теста по экономике 
   <details class="exam-quiz__key">
     <summary>Ключ и объяснения</summary>
     <ol>
-      <li><strong>Ответ А.</strong> Экономическая эффективность сопоставляет затраченные ресурсы и результат. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></li>
-      <li><strong>Ответ А.</strong> В сравнительной таблице КУ, БУ и АУ наблюдательный совет выделен у автономного учреждения. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></li>
-      <li><strong>Ответ Б.</strong> Математическое ожидание выплаты равно 0,10 × 50 000 = 5 000 руб. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></li>
-      <li><strong>Ответ В.</strong> По формуле β = t × Nw/Np снижение отношения работников к пенсионерам уменьшает β. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></li>
-      <li><strong>Ответ В.</strong> Индуцирование спроса основано на возможности поставщика влиять на медицинские решения пациента. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ В.</strong> Франшиза обозначает часть затрат, которую оплачивает сам застрахованный до покрытия остальных расходов по условиям полиса. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ А.</strong> Для модели социального медицинского страхования характерны целевые страховые взносы. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ Б.</strong> Сбор средств определяет источники поступлений и способы их мобилизации. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ Б.</strong> Глобальный бюджет фиксирует общий объём финансирования за определённый период. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ А.</strong> Лекция указывает на сближение в сборе и закупке средств при различиях организации пулов. <a href="../../year-1/social-sector/">Темы 8–9 · Карта курса и семинары</a></li>
+      <li><strong>Ответ Е.</strong> Экономическая эффективность соотносит затраты с результатом. Простое число мероприятий характеризует объём деятельности или результативность. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></li>
+      <li><strong>Ответ Д.</strong> АУ сочетает более широкую автономию с государственным заданием и наблюдательным советом. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></li>
+      <li><strong>Ответ Д.</strong> Ожидаемая выплата = 0,1 × 50 000 = 5 000 руб. С нагрузкой 20% брутто-премия равна 6 000 руб. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></li>
+      <li><strong>Ответ Е.</strong> β = t × Nw/Np. Сокращение относительного числа плательщиков создаёт давление на баланс и требует изменения иных параметров для сохранения выплат. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></li>
+      <li><strong>Ответ Е.</strong> Индуцирование спроса возникает, когда поставщик использует влияние на решение пациента в том числе при финансовой заинтересованности в увеличении объёма помощи. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Д.</strong> Франшиза увеличивает долю затрат, которую оплачивает сам пациент, и влияет на его решения о потреблении помощи. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Ж.</strong> Страховые взносы и страховые пулы являются характерными элементами системы. Государство регулирует её и может участвовать в финансировании. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Е.</strong> Revenue collection отвечает за поступление средств в систему, в том числе из налогов и целевых взносов. Оплата стационару относится к закупке. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Е.</strong> Глобальный бюджет фиксирует общий объём финансирования. Его финансовые стимулы должны сопровождаться контролем доступности и качества. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Е.</strong> Конвергенция особенно характерна для сбора и закупки. Институциональная организация объединения средств остаётся существенной областью различий. <a href="../../year-1/social-sector/">Темы 8–9 · Карта курса и семинары</a></li>
     </ol>
   </details>
   </section>
@@ -418,74 +854,183 @@ description: Восемь вариантов теста по экономике 
   <h3>Тренировочный вариант 4</h3>
   <form id="social-quiz-4" class="exam-quiz">
     <fieldset>
-      <legend>1. Какой пример отражает вертикальную справедливость в распределении помощи?</legend>
-      <label><input type="radio" name="q1" value="0" required><span>А. Пациенты с одинаковой потребностью получают одинаковую помощь</span></label>
-      <label><input type="radio" name="q1" value="0" required><span>Б. Приоритет зависит от общественных заслуг пациента</span></label>
-      <label><input type="radio" name="q1" value="1" required><span>В. Пациент с более тяжёлым состоянием получает более интенсивную помощь</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ В.</strong> Вертикальная справедливость допускает разные объёмы помощи соразмерно различиям в потребностях. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></div>
+      <legend>1. Что отражает вертикальную справедливость в здравоохранении?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Установление объёма помощи исключительно по общественным заслугам</li>
+        <li>Более интенсивная помощь людям с более тяжёлыми медицинскими потребностями</li>
+        <li>Одинаковая помощь людям с одинаковыми потребностями как критерий горизонтального равенства</li>
+        <li>Допустимость различной финансовой нагрузки в зависимости от платёжеспособности</li>
+      </ol>
+      <label><input type="radio" name="q1" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q1" value="1" required><span>Д. Верно 2 и 4</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Е. Верно 1 и 4</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Ж. Верно 1, 2 и 3</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> Вертикальная справедливость учитывает различия потребностей или платёжеспособности. Равное обращение при равных потребностях — горизонтальный принцип. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></div>
     </fieldset>
     <fieldset>
-      <legend>2. Какой принцип характеризует автономную организацию в экономической типологии госсектора лекции?</legend>
-      <label><input type="radio" name="q2" value="0" required><span>А. Полное отсутствие внешнего контроля</span></label>
-      <label><input type="radio" name="q2" value="1" required><span>Б. Самостоятельность менеджмента при подотчётности совету</span></label>
-      <label><input type="radio" name="q2" value="0" required><span>В. Постатейная смета и жёсткое административное управление</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ Б.</strong> Автономия сочетает управленческую свободу с подотчётностью наблюдательным или руководящим органам. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></div>
+      <legend>2. Какие свойства характерны для автономной организации в экономической типологии госсектора лекции?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Управленческие решения автономной организации полностью определяются постатейной ведомственной сметой</li>
+        <li>Полное отсутствие внешнего контроля</li>
+        <li>Подотчётность наблюдательному или руководящему совету</li>
+        <li>Возможность самостоятельно распределять ресурсы между направлениями в рамках бюджета</li>
+      </ol>
+      <label><input type="radio" name="q2" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Д. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Е. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q2" value="1" required><span>Ж. Верно 3 и 4</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Ж.</strong> Автономной организации свойственна подотчётность наблюдательному органу и свобода управления ресурсами в установленных пределах. Полное отсутствие контроля или жёсткая постатейная смета не характеризуют такую модель. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></div>
     </fieldset>
     <fieldset>
-      <legend>3. Почему пандемия или массовое стихийное бедствие затрудняют частное страхование при прочих равных?</legend>
-      <label><input type="radio" name="q3" value="0" required><span>А. Закон больших чисел исключает крупные выплаты</span></label>
-      <label><input type="radio" name="q3" value="0" required><span>Б. Индивидуальный риск всегда становится нулевым</span></label>
-      <label><input type="radio" name="q3" value="1" required><span>В. Убытки большого числа застрахованных могут быть взаимосвязаны</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ В.</strong> Сильно коррелирующие убытки ограничивают возможность распределить риск внутри пула. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></div>
+      <legend>3. Какие условия делают массовые стихийные бедствия и пандемии сложными для частного страхования?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Одновременное возникновение крупных выплат у страховщика</li>
+        <li>Коррелированность страховых случаев у многих участников</li>
+        <li>Все страховые случаи при пандемии статистически независимы</li>
+        <li>При увеличении числа застрахованных любой систематический риск гарантированно исчезает</li>
+      </ol>
+      <label><input type="radio" name="q3" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Д. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Е. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q3" value="1" required><span>Ж. Верно 1 и 2</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Ж.</strong> Диверсификация эффективнее при независимых рисках. Коррелированные массовые убытки ограничивают возможность сгладить их внутри частного пула. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></div>
     </fieldset>
     <fieldset>
-      <legend>4. Какой инструмент может одновременно увеличить число плательщиков пенсионных взносов и уменьшить число получателей пенсий?</legend>
-      <label><input type="radio" name="q4" value="1" required><span>А. Повышение пенсионного возраста при сохранении занятости</span></label>
-      <label><input type="radio" name="q4" value="0" required><span>Б. Повышение только размера пенсии</span></label>
-      <label><input type="radio" name="q4" value="0" required><span>В. Снижение ставки взноса</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> Поздний выход на пенсию способен увеличить время уплаты взносов и сократить период получения выплат. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></div>
+      <legend>4. Какие меры способны улучшать баланс распределительной пенсионной системы при старении населения, при прочих равных?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Повышение средней пенсии без дополнительных доходов</li>
+        <li>Рост числа официально занятых и плательщиков</li>
+        <li>Повышение ставки пенсионного взноса</li>
+        <li>Повышение пенсионного возраста, если занятость сохраняется</li>
+      </ol>
+      <label><input type="radio" name="q4" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Д. Верно 1 и 2</span></label>
+      <label><input type="radio" name="q4" value="1" required><span>Е. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Ж. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Е.</strong> Эти меры увеличивают поступления или уменьшают относительное число получателей. Повышение пенсий без роста ресурсов увеличивает расходы. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></div>
     </fieldset>
     <fieldset>
-      <legend>5. Что лучше иллюстрирует локальный монополизм в здравоохранении?</legend>
-      <label><input type="radio" name="q5" value="1" required><span>А. Одна доступная больница обслуживает удалённую территорию</span></label>
-      <label><input type="radio" name="q5" value="0" required><span>Б. В крупном городе работают десятки взаимозаменяемых клиник</span></label>
-      <label><input type="radio" name="q5" value="0" required><span>В. Пациент заключает договор с любым из множества поставщиков по всей стране без издержек</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> Территориальные ограничения и транспортные издержки могут ограничивать выбор даже при наличии других клиник в стране. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>5. Какие обстоятельства способствуют локальному монополизму поставщиков медицинской помощи?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Единственная доступная больница на удалённой территории</li>
+        <li>Высокие транспортные издержки обращения к альтернативным поставщикам</li>
+        <li>Необходимость срочного обращения, ограничивающая возможность поиска альтернатив</li>
+        <li>Ограниченный транспортный доступ может уменьшать число реально доступных альтернатив</li>
+      </ol>
+      <label><input type="radio" name="q5" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Д. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Е. Верно 1, 2 и 3</span></label>
+      <label><input type="radio" name="q5" value="1" required><span>Ж. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Ж.</strong> Ограниченный доступный выбор, транспортные издержки и срочность обращения могут создавать локальную рыночную власть поставщика. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>6. Какой инструмент направлен на предотвращение ухода здоровых граждан из страхового пула из-за неблагоприятного отбора?</legend>
-      <label><input type="radio" name="q6" value="0" required><span>А. Расширение возможностей страховщиков отказывать больным</span></label>
-      <label><input type="radio" name="q6" value="1" required><span>Б. Обязательное страхование</span></label>
-      <label><input type="radio" name="q6" value="0" required><span>В. Оплата стационара за койко-день</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ Б.</strong> Обязательный охват удерживает разные рисковые группы в пуле. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>6. Какие способы могут ослаблять неблагоприятный отбор в медицинском страховании?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Свободный отказ страховщиков от граждан с высоким риском является механизмом всеобщего страхового охвата</li>
+        <li>Групповое страхование крупных коллективов</li>
+        <li>Свободный выход здоровых застрахованных из пула при растущих премиях</li>
+        <li>Обязательное участие в страховой системе</li>
+      </ol>
+      <label><input type="radio" name="q6" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Д. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q6" value="1" required><span>Е. Верно 2 и 4</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Ж. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Е.</strong> Обязательный охват и групповая организация удерживают разные риски в пуле. Оценка рисков уменьшает информационную асимметрию, хотя может ограничивать доступность. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>7. Какая модель по Бёму сочетает частных поставщиков, общественный сектор финансирования и государственное регулирование?</legend>
-      <label><input type="radio" name="q7" value="1" required><span>А. Этатистское социальное медицинское страхование</span></label>
-      <label><input type="radio" name="q7" value="0" required><span>Б. Национальная медицинская служба</span></label>
-      <label><input type="radio" name="q7" value="0" required><span>В. Частная система здравоохранения</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> Именно такое сочетание доминирующих акторов выделено в четвёртом типе классификации лекции. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>7. Какие характеристики соответствуют этатистскому социальному медицинскому страхованию по Бёму в конспекте?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Финансирование преимущественно общественными страховыми институтами</li>
+        <li>Полное отсутствие государственного участия в регулировании</li>
+        <li>Преимущественно государственное регулирование</li>
+        <li>Преимущественно частные поставщики медицинской помощи</li>
+      </ol>
+      <label><input type="radio" name="q7" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q7" value="1" required><span>Д. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Е. Верно 2 и 4</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Ж. Верно 2 и 3</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> В классификации лекции этот тип совмещает частное предоставление, общественное финансирование и государственное регулирование. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>8. Какой риск характерен для оплаты амбулаторной помощи по подушевому нормативу без контроля качества?</legend>
-      <label><input type="radio" name="q8" value="1" required><span>А. Недооказание услуг</span></label>
-      <label><input type="radio" name="q8" value="0" required><span>Б. Увеличение оплачиваемых койко-дней</span></label>
-      <label><input type="radio" name="q8" value="0" required><span>В. Увеличение оплаты за каждую дополнительную услугу</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> Подушевое финансирование создаёт стимул экономить на затратах, который необходимо уравновешивать контролем качества и доступности. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>8. Какие стимулы и риски могут возникать при подушевой оплате амбулаторной помощи?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Риск недооказания помощи при недостаточном контроле качества</li>
+        <li>Автоматическая оплата каждого дополнительного визита сверх подушевого тарифа</li>
+        <li>Сдерживание издержек на прикреплённого пациента</li>
+        <li>Стимул профилактики, уменьшающей будущую потребность в дорогостоящем лечении</li>
+      </ol>
+      <label><input type="radio" name="q8" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q8" value="1" required><span>Д. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Е. Верно 1 и 3</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Ж. Верно 2 и 4</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> Подушевой норматив способствует рациональному расходованию средств, но может стимулировать недооказание услуг при слабом контроле. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>9. Какой вариант ДМС даёт возможность быстрее получить те же услуги в альтернативной сети клиник?</legend>
-      <label><input type="radio" name="q9" value="0" required><span>А. Замещающее (substitutive)</span></label>
-      <label><input type="radio" name="q9" value="1" required><span>Б. Добавляющее (supplementary)</span></label>
-      <label><input type="radio" name="q9" value="0" required><span>В. Дополняющее (complementary)</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ Б.</strong> Добавляющая страховка предоставляет дополнительный сервис, выбор поставщика или более быстрый доступ к услугам базового пакета. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>9. Что характеризует добавляющее (supplementary) ДМС в рассмотренной типологии?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Более быстрый доступ к услугам государственного пакета через альтернативную сеть</li>
+        <li>Полное замещение государственного страхового покрытия</li>
+        <li>Дополнительный выбор врача или повышенный комфорт</li>
+        <li>Параллельное существование с основным государственным пакетом</li>
+      </ol>
+      <label><input type="radio" name="q9" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Д. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Е. Верно 1 и 3</span></label>
+      <label><input type="radio" name="q9" value="1" required><span>Ж. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Ж.</strong> Добавляющее ДМС обычно обеспечивает альтернативный доступ и дополнительный сервис по услугам, которые доступны также в публичной системе. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>10. Какой инструмент активной политики занятости помогает работнику устранить территориальное несоответствие спроса и предложения труда?</legend>
-      <label><input type="radio" name="q10" value="0" required><span>А. Ежемесячное пособие по безработице без условий трудоустройства</span></label>
-      <label><input type="radio" name="q10" value="0" required><span>Б. Индексация пенсий</span></label>
-      <label><input type="radio" name="q10" value="1" required><span>В. Субсидия на переезд к месту трудоустройства</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ В.</strong> Субсидируемая миграция снижает издержки переезда из трудоизбыточного региона в регион с дефицитом кадров. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Темы 4–5 · Социальная помощь и занятость</a></div>
+      <legend>10. Какие меры активной политики занятости могут уменьшать территориальное несоответствие спроса и предложения труда?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Индексация пенсий независимо от трудоустройства</li>
+        <li>Информационное содействие поиску вакансий в других регионах</li>
+        <li>Субсидия на переезд в регион с подходящими вакансиями</li>
+        <li>Содействие трудоустройству и компенсация части издержек мобильности</li>
+      </ol>
+      <label><input type="radio" name="q10" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q10" value="1" required><span>Д. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Е. Верно 3 и 4</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Ж. Верно 1, 2 и 3</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> Меры активной политики снижают издержки миграции и поиска подходящей занятости, помогая соединять работников с вакансиями. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Темы 4–5 · Социальная помощь и занятость</a></div>
     </fieldset>
     <div class="exam-quiz__actions" hidden>
       <button class="md-button md-button--primary" type="submit">Проверить ответы</button>
@@ -496,16 +1041,16 @@ description: Восемь вариантов теста по экономике 
   <details class="exam-quiz__key">
     <summary>Ключ и объяснения</summary>
     <ol>
-      <li><strong>Ответ В.</strong> Вертикальная справедливость допускает разные объёмы помощи соразмерно различиям в потребностях. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></li>
-      <li><strong>Ответ Б.</strong> Автономия сочетает управленческую свободу с подотчётностью наблюдательным или руководящим органам. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></li>
-      <li><strong>Ответ В.</strong> Сильно коррелирующие убытки ограничивают возможность распределить риск внутри пула. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></li>
-      <li><strong>Ответ А.</strong> Поздний выход на пенсию способен увеличить время уплаты взносов и сократить период получения выплат. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></li>
-      <li><strong>Ответ А.</strong> Территориальные ограничения и транспортные издержки могут ограничивать выбор даже при наличии других клиник в стране. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ Б.</strong> Обязательный охват удерживает разные рисковые группы в пуле. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ А.</strong> Именно такое сочетание доминирующих акторов выделено в четвёртом типе классификации лекции. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ А.</strong> Подушевое финансирование создаёт стимул экономить на затратах, который необходимо уравновешивать контролем качества и доступности. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ Б.</strong> Добавляющая страховка предоставляет дополнительный сервис, выбор поставщика или более быстрый доступ к услугам базового пакета. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ В.</strong> Субсидируемая миграция снижает издержки переезда из трудоизбыточного региона в регион с дефицитом кадров. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Темы 4–5 · Социальная помощь и занятость</a></li>
+      <li><strong>Ответ Д.</strong> Вертикальная справедливость учитывает различия потребностей или платёжеспособности. Равное обращение при равных потребностях — горизонтальный принцип. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></li>
+      <li><strong>Ответ Ж.</strong> Автономной организации свойственна подотчётность наблюдательному органу и свобода управления ресурсами в установленных пределах. Полное отсутствие контроля или жёсткая постатейная смета не характеризуют такую модель. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></li>
+      <li><strong>Ответ Ж.</strong> Диверсификация эффективнее при независимых рисках. Коррелированные массовые убытки ограничивают возможность сгладить их внутри частного пула. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></li>
+      <li><strong>Ответ Е.</strong> Эти меры увеличивают поступления или уменьшают относительное число получателей. Повышение пенсий без роста ресурсов увеличивает расходы. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></li>
+      <li><strong>Ответ Ж.</strong> Ограниченный доступный выбор, транспортные издержки и срочность обращения могут создавать локальную рыночную власть поставщика. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Е.</strong> Обязательный охват и групповая организация удерживают разные риски в пуле. Оценка рисков уменьшает информационную асимметрию, хотя может ограничивать доступность. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Д.</strong> В классификации лекции этот тип совмещает частное предоставление, общественное финансирование и государственное регулирование. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Д.</strong> Подушевой норматив способствует рациональному расходованию средств, но может стимулировать недооказание услуг при слабом контроле. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Ж.</strong> Добавляющее ДМС обычно обеспечивает альтернативный доступ и дополнительный сервис по услугам, которые доступны также в публичной системе. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Д.</strong> Меры активной политики снижают издержки миграции и поиска подходящей занятости, помогая соединять работников с вакансиями. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Темы 4–5 · Социальная помощь и занятость</a></li>
     </ol>
   </details>
   </section>
@@ -513,74 +1058,183 @@ description: Восемь вариантов теста по экономике 
   <h3>Тренировочный вариант 5</h3>
   <form id="social-quiz-5" class="exam-quiz">
     <fieldset>
-      <legend>1. По оценкам, приведённым в конспекте темы 1, какая доля мирового ВВП приходится на здравоохранение?</legend>
-      <label><input type="radio" name="q1" value="0" required><span>А. Около 1%</span></label>
-      <label><input type="radio" name="q1" value="1" required><span>Б. Около 10%</span></label>
-      <label><input type="radio" name="q1" value="0" required><span>В. Около 35%</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ Б.</strong> В конспекте приводится округлённая оценка около 10% мирового ВВП. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></div>
+      <legend>1. Какие утверждения о масштабах социальной сферы соответствуют оценкам в конспекте темы 1?</legend>
+      <ol class="exam-quiz__statements">
+        <li>На здравоохранение во всех странах независимо от доходов приходится одна и та же доля ВВП</li>
+        <li>Здравоохранение составляет около 10% мирового ВВП</li>
+        <li>Совокупные расходы на социальную сферу в развитых странах оценивались примерно в 30–35% ВВП</li>
+        <li>Государственные расходы на образование в мире оценивались примерно в 3,5–4,5% ВВП</li>
+      </ol>
+      <label><input type="radio" name="q1" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q1" value="1" required><span>Д. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Е. Верно 2 и 3</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>Ж. Верно 1 и 3</span></label>
+      <label><input type="radio" name="q1" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> Это округлённые оценки из конспекта. Реальные доли различаются между странами и зависят от периода и используемой методики. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></div>
     </fieldset>
     <fieldset>
-      <legend>2. Что в рассмотренной модели английского NHS Trust делает совет директоров?</legend>
-      <label><input type="radio" name="q2" value="1" required><span>А. Назначает исполнительных руководителей и контролирует их работу</span></label>
-      <label><input type="radio" name="q2" value="0" required><span>Б. Индивидуально оплачивает страховые взносы пациентов</span></label>
-      <label><input type="radio" name="q2" value="0" required><span>В. Ежедневно назначает лечение каждому пациенту</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> Совет отвечает за подбор и контроль менеджмента, который ведёт текущую деятельность. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></div>
+      <legend>2. Какие функции характерны для совета директоров английского больничного траста в модели лекции?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Исполнительные руководители неподотчётны совету</li>
+        <li>Подбор и назначение исполнительных руководителей</li>
+        <li>Ежедневное определение индивидуальной тактики лечения каждого пациента</li>
+        <li>Контроль финансовой деятельности и качества работы менеджмента</li>
+      </ol>
+      <label><input type="radio" name="q2" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q2" value="1" required><span>Д. Верно 2 и 4</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Е. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>Ж. Верно 2 и 3</span></label>
+      <label><input type="radio" name="q2" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> Совет отвечает за стратегическое управление и надзор, а текущая деятельность возложена на исполнительный менеджмент. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></div>
     </fieldset>
     <fieldset>
-      <legend>3. Вероятность убытка 20%, размер 10 000 руб., нагрузка страховщика 25% от нетто-премии. Какова брутто-премия?</legend>
-      <label><input type="radio" name="q3" value="0" required><span>А. 2 000 руб.</span></label>
-      <label><input type="radio" name="q3" value="1" required><span>Б. 2 500 руб.</span></label>
-      <label><input type="radio" name="q3" value="0" required><span>В. 12 500 руб.</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ Б.</strong> Нетто-премия составляет 2 000 руб. Брутто-премия равна 2 000 × 1,25 = 2 500 руб. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></div>
+      <legend>3. Вероятность убытка 20%, размер 10 000 руб., нагрузка страховщика 25% нетто-премии. Какие утверждения верны?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Брутто-премия равна 2 500 руб.</li>
+        <li>Брутто-премия равна 12 500 руб.</li>
+        <li>Нагрузка страховщика равна 500 руб.</li>
+        <li>Нетто-премия равна 2 000 руб.</li>
+      </ol>
+      <label><input type="radio" name="q3" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q3" value="1" required><span>Д. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Е. Верно 1 и 3</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>Ж. Верно 1, 2 и 3</span></label>
+      <label><input type="radio" name="q3" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> pL = 0,2 × 10 000 = 2 000. Нагрузка составляет 500, брутто-премия — 2 500 руб. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></div>
     </fieldset>
     <fieldset>
-      <legend>4. Что происходит с пенсионными взносами в накопительной системе в её базовой модели?</legend>
-      <label><input type="radio" name="q4" value="1" required><span>А. Они аккумулируются и инвестируются для будущих выплат</span></label>
-      <label><input type="radio" name="q4" value="0" required><span>Б. Они перечисляются исключительно в фонд страхования безработицы</span></label>
-      <label><input type="radio" name="q4" value="0" required><span>В. Они целиком направляются текущим пенсионерам</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> Накопления инвестируются, а будущие выплаты зависят от накопленного капитала и условий системы. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></div>
+      <legend>4. Какие утверждения описывают базовую накопительную пенсионную модель?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Индивидуальные накопления направляются на финансирование будущих пенсионных выплат</li>
+        <li>Инфляция и финансовые кризисы могут снижать стоимость накоплений в реальном выражении</li>
+        <li>Будущая пенсия связана с размером накопленного капитала</li>
+        <li>Взносы аккумулируются и инвестируются для будущих выплат</li>
+      </ol>
+      <label><input type="radio" name="q4" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Д. Верно 2 и 4</span></label>
+      <label><input type="radio" name="q4" value="0" required><span>Е. Верно 2 и 3</span></label>
+      <label><input type="radio" name="q4" value="1" required><span>Ж. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Ж.</strong> В накопительной модели средства капитализируются для будущих выплат, а её результаты зависят от накоплений и инвестиционных условий. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></div>
     </fieldset>
     <fieldset>
-      <legend>5. Какой из механизмов предназначен для регулирования доступа к узким специалистам через первичное звено?</legend>
-      <label><input type="radio" name="q5" value="0" required><span>А. Risk-adjustment</span></label>
-      <label><input type="radio" name="q5" value="0" required><span>Б. Cream-skimming</span></label>
-      <label><input type="radio" name="q5" value="1" required><span>В. Gatekeeping</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ В.</strong> Gatekeeping предусматривает координацию доступа к специалистам, в частности через направление врача первичного звена. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>5. Что характеризует gatekeeping в здравоохранении?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Способность регулировать потоки пациентов и необоснованное использование специализированной помощи</li>
+        <li>Отбор страховщиками только молодых и здоровых пациентов</li>
+        <li>Координация обращения пациента к узким специалистам через первичное звено</li>
+        <li>Возможность обязательного направления врача общей практики</li>
+      </ol>
+      <label><input type="radio" name="q5" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q5" value="1" required><span>Д. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Е. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>Ж. Верно 1 и 3</span></label>
+      <label><input type="radio" name="q5" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> Gatekeeping организует последовательность получения помощи, используя первичное звено как координатора доступа к специалистам. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>6. Какая последовательность иллюстрирует «страховую спираль» при неблагоприятном отборе?</legend>
-      <label><input type="radio" name="q6" value="0" required><span>А. Введение обязательного охвата → исчезновение пула → прекращение взносов</span></label>
-      <label><input type="radio" name="q6" value="0" required><span>Б. Снижение среднего риска → повышение премии → приток больных при неизменной цене</span></label>
-      <label><input type="radio" name="q6" value="1" required><span>В. Рост среднего риска в пуле → повышение премии → выход более здоровых</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ В.</strong> Рост средней стоимости риска ведёт к увеличению премии, из-за чего здоровые участники могут уходить. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>6. Какие звенья характерны для спирали неблагоприятного отбора в добровольном страховании?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Повышение страховой премии вследствие роста среднего риска</li>
+        <li>Рост доли клиентов с высокими ожидаемыми затратами</li>
+        <li>Автоматическое снижение средней стоимости страховых случаев после выхода здоровых участников</li>
+        <li>Здоровые застрахованные всегда увеличивают своё участие после каждого повышения премии</li>
+      </ol>
+      <label><input type="radio" name="q6" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Д. Верно 1 и 3</span></label>
+      <label><input type="radio" name="q6" value="1" required><span>Е. Верно 1 и 2</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>Ж. Верно 2 и 3</span></label>
+      <label><input type="radio" name="q6" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Е.</strong> Убытки и средний риск пула могут расти при концентрации людей с высокими ожидаемыми затратами, что приводит к повышению премий. Здоровые люди могут покидать пул, ухудшая его состав. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>7. Какая пара функций наиболее явно институционально разделена в страховой системе с отдельным плательщиком и больницей?</legend>
-      <label><input type="radio" name="q7" value="1" required><span>А. Закупка и предоставление медицинской помощи</span></label>
-      <label><input type="radio" name="q7" value="0" required><span>Б. Диагностика и лечение</span></label>
-      <label><input type="radio" name="q7" value="0" required><span>В. Сбор страховых взносов и взимание налогов</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> Страховщик выступает покупателем помощи, медицинская организация предоставляет услуги. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>7. Какие утверждения об институциональном разделении покупателя и поставщика помощи верны?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Поставщик непосредственно оказывает медицинские услуги</li>
+        <li>Разделение ролей может поддерживать договорной контроль объёма и качества помощи</li>
+        <li>Разделение означает, что страховщик обязан самостоятельно выполнять все медицинские вмешательства</li>
+        <li>Покупатель финансирует или закупает медицинскую помощь</li>
+      </ol>
+      <label><input type="radio" name="q7" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Д. Верно 1 и 2</span></label>
+      <label><input type="radio" name="q7" value="1" required><span>Е. Верно 1, 2 и 4</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>Ж. Верно 1, 2 и 3</span></label>
+      <label><input type="radio" name="q7" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Е.</strong> Страховщик или другой плательщик выступает покупателем, а медицинская организация — поставщиком услуг. Контрактные механизмы могут регулировать их взаимодействие. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>8. При оплате случая по КСГ тариф за данный случай фиксирован. Какой экономический стимул возникает при прочих равных?</legend>
-      <label><input type="radio" name="q8" value="0" required><span>А. Увеличивать выручку за счёт каждой отдельной манипуляции в рамках фиксированного тарифа</span></label>
-      <label><input type="radio" name="q8" value="0" required><span>Б. Удлинять лечение ради оплаты каждого дополнительного дня</span></label>
-      <label><input type="radio" name="q8" value="1" required><span>В. Снижать издержки лечения случая</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ В.</strong> Экономия ресурсов в пределах установленного тарифа повышает финансовый результат поставщика. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>8. Какие стимулы создаёт оплата законченного случая по КСГ при фиксированном тарифе?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Снижение ресурсоёмкости случая в пределах требований к качеству</li>
+        <li>Фиксированный тариф полностью исключает риск преждевременной выписки независимо от контроля</li>
+        <li>Сокращение необоснованно длительной госпитализации</li>
+        <li>Рост выручки за каждую отдельно выполненную манипуляцию внутри фиксированного тарифа</li>
+      </ol>
+      <label><input type="radio" name="q8" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Д. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>Е. Верно 2 и 4</span></label>
+      <label><input type="radio" name="q8" value="1" required><span>Ж. Верно 1 и 3</span></label>
+      <label><input type="radio" name="q8" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Ж.</strong> Фиксированный тариф за случай стимулирует экономию ресурсов и сокращение неоправданно долгих госпитализаций. Риск преждевременной выписки сохраняется при недостаточном контроле. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>9. Что характеризует квазирынок в здравоохранении, рассмотренный на примере Великобритании?</legend>
-      <label><input type="radio" name="q9" value="1" required><span>А. Контракты между покупателями и поставщиками при регулируемом финансировании</span></label>
-      <label><input type="radio" name="q9" value="0" required><span>Б. Единая административная смета без разделения заказчика и поставщика</span></label>
-      <label><input type="radio" name="q9" value="0" required><span>В. Индивидуальные прямые сделки пациентов со всеми поставщиками по свободным ценам</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ А.</strong> Квазирынок использует контрактные и конкурентные элементы при государственном регулировании. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
+      <legend>9. Что характеризует квазирынок в здравоохранении по лекции Шишкина?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Контрактные отношения между покупателями и поставщиками</li>
+        <li>Разделение функций покупателя и поставщика медицинской помощи</li>
+        <li>Пациенты при любом квазирынке обязательно платят полную стоимость помощи непосредственно поставщику</li>
+        <li>Обязательная полная свобода цен, капитала и прямых платежей пациентов</li>
+      </ol>
+      <label><input type="radio" name="q9" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q9" value="1" required><span>Д. Верно 1 и 2</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Е. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>Ж. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q9" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Д.</strong> Квазирынок использует институциональное разделение покупателя и поставщика и контрактные отношения при регулируемом финансировании. Полная свобода цен и обязательные прямые платежи пациентов не являются его признаками. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></div>
     </fieldset>
     <fieldset>
-      <legend>10. Какая логика оценки предложения о реформе наиболее соответствует карте курса?</legend>
-      <label><input type="radio" name="q10" value="0" required><span>А. Рост числа приказов → автоматическое улучшение доступности</span></label>
-      <label><input type="radio" name="q10" value="1" required><span>Б. Проблема → механизм реформы → ожидаемый эффект → показатель проверки</span></label>
-      <label><input type="radio" name="q10" value="0" required><span>В. Стоимость внедрения → выбор наиболее дорогого решения независимо от эффекта</span></label>
-      <div class="exam-quiz__feedback" hidden><strong>Ответ Б.</strong> Оценка реформы связывает исходную проблему с механизмом и проверяемым результатом. <a href="../../year-1/social-sector/">Темы 8–9 · Карта курса и семинары</a></div>
+      <legend>10. Какие элементы нужны для обоснованной оценки предлагаемой реформы здравоохранения?</legend>
+      <ol class="exam-quiz__statements">
+        <li>Механизм действия предлагаемого инструмента</li>
+        <li>Выбор самого дорогого решения независимо от доступных альтернатив</li>
+        <li>Ожидаемый результат и показатель, по которому можно его проверить</li>
+        <li>Описание исходной проблемы и причин её возникновения</li>
+      </ol>
+      <label><input type="radio" name="q10" value="0" required><span>А. Только 1</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Б. Только 2</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>В. Только 3</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Г. Только 4</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Д. Верно 2 и 4</span></label>
+      <label><input type="radio" name="q10" value="1" required><span>Е. Верно 1, 3 и 4</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>Ж. Верно 2, 3 и 4</span></label>
+      <label><input type="radio" name="q10" value="0" required><span>З. Верны все утверждения</span></label>
+      <div class="exam-quiz__feedback" hidden><strong>Ответ Е.</strong> Оценка связывает исходную проблему, инструмент, механизм, ожидаемый эффект и его измерение, что позволяет обсуждать результативность реформы. <a href="../../year-1/social-sector/">Темы 8–9 · Карта курса и семинары</a></div>
     </fieldset>
     <div class="exam-quiz__actions" hidden>
       <button class="md-button md-button--primary" type="submit">Проверить ответы</button>
@@ -591,16 +1245,16 @@ description: Восемь вариантов теста по экономике 
   <details class="exam-quiz__key">
     <summary>Ключ и объяснения</summary>
     <ol>
-      <li><strong>Ответ Б.</strong> В конспекте приводится округлённая оценка около 10% мирового ВВП. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></li>
-      <li><strong>Ответ А.</strong> Совет отвечает за подбор и контроль менеджмента, который ведёт текущую деятельность. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></li>
-      <li><strong>Ответ Б.</strong> Нетто-премия составляет 2 000 руб. Брутто-премия равна 2 000 × 1,25 = 2 500 руб. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></li>
-      <li><strong>Ответ А.</strong> Накопления инвестируются, а будущие выплаты зависят от накопленного капитала и условий системы. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></li>
-      <li><strong>Ответ В.</strong> Gatekeeping предусматривает координацию доступа к специалистам, в частности через направление врача первичного звена. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ В.</strong> Рост средней стоимости риска ведёт к увеличению премии, из-за чего здоровые участники могут уходить. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ А.</strong> Страховщик выступает покупателем помощи, медицинская организация предоставляет услуги. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ В.</strong> Экономия ресурсов в пределах установленного тарифа повышает финансовый результат поставщика. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ А.</strong> Квазирынок использует контрактные и конкурентные элементы при государственном регулировании. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
-      <li><strong>Ответ Б.</strong> Оценка реформы связывает исходную проблему с механизмом и проверяемым результатом. <a href="../../year-1/social-sector/">Темы 8–9 · Карта курса и семинары</a></li>
+      <li><strong>Ответ Д.</strong> Это округлённые оценки из конспекта. Реальные доли различаются между странами и зависят от периода и используемой методики. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></li>
+      <li><strong>Ответ Д.</strong> Совет отвечает за стратегическое управление и надзор, а текущая деятельность возложена на исполнительный менеджмент. <a href="../../year-1/social-sector-intro-and-organizations/">Темы 1–2 · Социальная сфера и организации</a></li>
+      <li><strong>Ответ Д.</strong> pL = 0,2 × 10 000 = 2 000. Нагрузка составляет 500, брутто-премия — 2 500 руб. <a href="../../year-1/social-sector-kolosnitsyna-social-insurance/">Тема 3 · Социальное страхование</a></li>
+      <li><strong>Ответ Ж.</strong> В накопительной модели средства капитализируются для будущих выплат, а её результаты зависят от накоплений и инвестиционных условий. <a href="../../year-1/social-sector-kolosnitsyna-pensions/">Тема 3 · Пенсионные системы</a></li>
+      <li><strong>Ответ Д.</strong> Gatekeeping организует последовательность получения помощи, используя первичное звено как координатора доступа к специалистам. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Е.</strong> Убытки и средний риск пула могут расти при концентрации людей с высокими ожидаемыми затратами, что приводит к повышению премий. Здоровые люди могут покидать пул, ухудшая его состав. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Е.</strong> Страховщик или другой плательщик выступает покупателем, а медицинская организация — поставщиком услуг. Контрактные механизмы могут регулировать их взаимодействие. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Ж.</strong> Фиксированный тариф за случай стимулирует экономию ресурсов и сокращение неоправданно долгих госпитализаций. Риск преждевременной выписки сохраняется при недостаточном контроле. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Д.</strong> Квазирынок использует институциональное разделение покупателя и поставщика и контрактные отношения при регулируемом финансировании. Полная свобода цен и обязательные прямые платежи пациентов не являются его признаками. <a href="../../year-1/social-sector-shishkin-healthcare-economics-and-financing/">Темы 6–7 · Экономика и финансирование медицины</a></li>
+      <li><strong>Ответ Е.</strong> Оценка связывает исходную проблему, инструмент, механизм, ожидаемый эффект и его измерение, что позволяет обсуждать результативность реформы. <a href="../../year-1/social-sector/">Темы 8–9 · Карта курса и семинары</a></li>
     </ol>
   </details>
   </section>
