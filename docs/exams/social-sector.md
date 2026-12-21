@@ -5,7 +5,7 @@ description: Карта тем и шесть пробных тестов по э
 
 # Управление и экономика социальной сферы
 
-**22 декабря, Мясницкая, 20, ауд. 519.** По объявлению экзамен составляет 50% итоговой оценки. Формат — 10 закрытых вопросов по 1 баллу. Ниже шесть тренировочных вариантов по темам курса: 60 вопросов с ответами и объяснениями.
+**22 декабря, Мясницкая, 20, ауд. 519.** По объявлению экзамен составляет 50% итоговой оценки. Формат — 10 закрытых вопросов по 1 баллу. Ниже шесть тренировочных вариантов по темам курса: 60 вопросов с ответами и объяснениями, а также случайный тест из 10 вопросов.
 
 ## Что повторить
 
@@ -20,11 +20,12 @@ description: Карта тем и шесть пробных тестов по э
 
 ## Пробные тесты
 
-Выберите вариант, ответьте на все 10 вопросов и нажмите «Проверить ответы». После проверки будут показаны итоговый балл, верные варианты и объяснения. Исходный тест сохранён, ещё пять составлены по конспектам С. В. Шишкина и М. Г. Колосницыной.
+Выберите вариант, ответьте на все 10 вопросов и нажмите «Проверить ответы». После проверки будут показаны итоговый балл, верные варианты и объяснения. Случайный тест выбирает 10 разных вопросов из всех 60 и перемешивает ответы. Исходный тест и пять дополнительных вариантов составлены по конспектам С. В. Шишкина и М. Г. Колосницыной.
 
 <div class="exam-quiz-set">
   <div class="exam-quiz-nav" aria-label="Варианты теста" hidden>
     <button class="md-button" type="button" data-variant="0" aria-pressed="true">Исходный тест</button>
+    <button class="md-button" type="button" data-variant="random" aria-pressed="false">Случайный тест</button>
     <button class="md-button" type="button" data-variant="1" aria-pressed="false">Вариант 1</button>
     <button class="md-button" type="button" data-variant="2" aria-pressed="false">Вариант 2</button>
     <button class="md-button" type="button" data-variant="3" aria-pressed="false">Вариант 3</button>
@@ -600,6 +601,18 @@ description: Карта тем и шесть пробных тестов по э
       <li><strong>Ответ Б.</strong> Оценка реформы связывает исходную проблему с механизмом и проверяемым результатом. <a href="../../year-1/social-sector/">Темы 8–9 · Карта курса и семинары</a></li>
     </ol>
   </details>
+  </section>
+  <section class="exam-quiz-panel" data-variant="random" aria-label="Случайный тест" hidden>
+  <h3>Случайный тест</h3>
+  <p>10 вопросов из всех 60. Нажмите «Новый случайный тест», чтобы получить другую подборку.</p>
+  <button class="md-button" type="button" id="social-quiz-new">Новый случайный тест</button>
+  <form id="social-quiz-random" class="exam-quiz">
+    <div class="exam-quiz__actions" hidden>
+      <button class="md-button md-button--primary" type="submit">Проверить ответы</button>
+      <button class="md-button" type="reset">Начать заново</button>
+    </div>
+    <p role="status" class="exam-quiz__result"></p>
+  </form>
   </section>
 </div>
 

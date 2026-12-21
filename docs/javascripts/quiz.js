@@ -1,4 +1,35 @@
 (() => {
+  const answerLetters = ["А", "Б", "В"];
+
+  function shuffle(items) {
+    const shuffled = [...items];
+    for (let index = shuffled.length - 1; index > 0; index--) {
+      const other = Math.floor(Math.random() * (index + 1));
+      [shuffled[index], shuffled[other]] = [shuffled[other], shuffled[index]];
+    }
+    return shuffled;
+  }
+
+  function createRandomQuestion(template, index) {
+    const question = template.cloneNode(true);
+    const legend = question.querySelector("legend");
+    legend.textContent = legend.textContent.replace(/^\d+\./, `${index + 1}.`);
+    const feedback = question.querySelector(".exam-quiz__feedback");
+
+    shuffle(question.querySelectorAll("label")).forEach((label, answerIndex) => {
+      const input = label.querySelector("input");
+      const text = label.querySelector("span");
+      const letter = answerLetters[answerIndex];
+      input.name = `q${index + 1}`;
+      text.textContent = text.textContent.replace(/^[АБВ]\./, `${letter}.`);
+      if (input.value === "1") {
+        feedback.querySelector("strong").textContent = `Ответ ${letter}.`;
+      }
+      question.insertBefore(label, feedback);
+    });
+    return question;
+  }
+
   function mountQuiz() {
     const quizSet = document.querySelector(".exam-quiz-set");
     if (!quizSet || quizSet.dataset.ready) return;
@@ -7,8 +38,20 @@
     const nav = quizSet.querySelector(".exam-quiz-nav");
     const buttons = [...nav.querySelectorAll("button")];
     const panels = [...quizSet.querySelectorAll(".exam-quiz-panel")];
+    const questionBank = [...quizSet.querySelectorAll(".exam-quiz fieldset")]
+      .map(question => question.cloneNode(true));
+    const randomQuiz = quizSet.querySelector("#social-quiz-random");
+    const randomActions = randomQuiz.querySelector(".exam-quiz__actions");
+
+    function newRandomTest() {
+      randomQuiz.reset();
+      randomQuiz.querySelectorAll("fieldset").forEach(question => question.remove());
+      const questions = shuffle(questionBank).slice(0, 10).map(createRandomQuestion);
+      randomActions.before(...questions);
+    }
 
     function selectVariant(variant) {
+      if (variant === "random" && !randomQuiz.querySelector("fieldset")) newRandomTest();
       buttons.forEach(button => {
         button.setAttribute("aria-pressed", String(button.dataset.variant === variant));
       });
@@ -18,6 +61,7 @@
     buttons.forEach(button => {
       button.addEventListener("click", () => selectVariant(button.dataset.variant));
     });
+    quizSet.querySelector("#social-quiz-new").addEventListener("click", newRandomTest);
     selectVariant(buttons[0].dataset.variant);
     nav.hidden = false;
 
@@ -26,13 +70,13 @@
       const key = panel.querySelector(".exam-quiz__key");
       const actions = quiz.querySelector(".exam-quiz__actions");
       const result = quiz.querySelector(".exam-quiz__result");
-      const questions = [...quiz.querySelectorAll("fieldset")];
       const submit = quiz.querySelector("button[type=submit]");
       actions.hidden = false;
-      key.hidden = true;
+      if (key) key.hidden = true;
 
       quiz.addEventListener("submit", event => {
         event.preventDefault();
+        const questions = [...quiz.querySelectorAll("fieldset")];
         const errors = [];
         questions.forEach((question, index) => {
           const selected = question.querySelector("input:checked");
@@ -53,7 +97,7 @@
       });
 
       quiz.addEventListener("reset", () => {
-        questions.forEach(question => {
+        quiz.querySelectorAll("fieldset").forEach(question => {
           question.querySelectorAll("input").forEach(input => {
             input.disabled = false;
             input.closest("label").classList.remove("exam-quiz__correct", "exam-quiz__wrong");
